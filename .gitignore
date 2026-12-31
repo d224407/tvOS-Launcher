@@ -1,18 +1,17 @@
+# Gradle and IDE
+.gradle/
+.kotlin/
+.idea/
 build/
-*.apk
-signing.keystore
-debug.keystore
+local.properties
+*.iml
+
+# Signing keys and packages
 *.jks
+*.keystore
 keystore-password.txt
+*.apk
+
+# OS
 .DS_Store
 Thumbs.db
-tg.md
-x.md
-techolay.md
-xda.md
-reddit.md
-4pda.md
-screenshots-ru/
-release_notes_*.md
-tvOS-Launcher-*.apk
-
