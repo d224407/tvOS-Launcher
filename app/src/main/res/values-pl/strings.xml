@@ -109,7 +109,6 @@
     <string name="text_application" formatted="false">"APLIKACJA"</string>
     <string name="text_apps_825c0a" formatted="false">"Aplikacje"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"Zapytaj, kto ogląda po włączeniu"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Przypisz akcje Pojedynczego naciśnięcia (1x), Podwójnego naciśnięcia (2x) i Potrójnego naciśnięcia (3x) dla każdego przycisku pilota - na przykład otwieranie nakładki Panelu sterowania, nakładki Przełącznika ostatnich aplikacji lub dowolnej zainstalowanej aplikacji."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Przypisz akcje Pojedyncze stuknięcie (1x), Podwójne stuknięcie (2x) i Potrójne stuknięcie (3x)"</string>
     <string name="text_auto_change_interval" formatted="false">"Interwał automatycznej zmiany"</string>
     <string name="text_automatic_launch_on_boot_disabled" formatted="false">"Automatyczne uruchamianie przy starcie systemu wyłączone."</string>
@@ -466,7 +465,6 @@
     <string name="text_updates_3c957c" formatted="false">"Aktualizacje"</string>
     <string name="text_use_my_location" formatted="false">"Użyj mojej lokalizacji"</string>
     <string name="text_use_presentation" formatted="false">"Użyj prezentacji"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Używane do pogody na ekranie głównym i lokalnych nagłówków."</string>
     <string name="text_used_recent_apps" formatted="false">"% · Ostatnie aplikacje"</string>
     <string name="text_version" formatted="false">"Wersja"</string>
     <string name="text_version_info" formatted="false">"INFORMACJE O WERSJI"</string>
@@ -562,8 +560,6 @@
     <string name="text_built_in_actions" formatted="false">"WBUDOWANE DZIAŁANIA"</string>
     <string name="text_button_mapper_control_panel" formatted="false">"Mapowanie przycisków i panel sterowania"</string>
     <string name="text_by_default_live_news_automatically_syncs" formatted="false">"Domyślnie wiadomości na żywo dostosowują się do wybranego języka launchera. Wybór kraju powyżej zastępuje to ustawienie dla widżetu wiadomości."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w" formatted="false">"Domyślnie godziny modlitwy używają lokalizacji pogody wybranej podczas konfiguracji lub w ustawieniach pogody. Wyszukaj albo wybierz miasto powyżej, aby ustawić osobną lokalizację dla godzin modlitwy."</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Zmienia język tekstów na ekranie głównym oraz język daty, pogody i ustawień."</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Wybierz zdjęcie lub motyw kolorów otoczenia jako tło aplikacji."</string>
     <string name="text_choose_tvos_launcher_when_asked" formatted="false">"Gdy pojawi się pytanie, wybierz tvOS Launcher"</string>
     <string name="text_chromecast_built_in_google_cast_receiver" formatted="false">"Wbudowany Chromecast / odbiornik Google Cast (opcjonalny — zachowaj, jeśli przesyłasz obraz z telefonu)"</string>

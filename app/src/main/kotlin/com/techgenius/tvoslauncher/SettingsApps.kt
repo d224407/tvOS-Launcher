@@ -566,12 +566,6 @@ internal fun SettingsActivity.pageButtonMapper() {
         )
     }
 
-    infoNote(
-        I18n.resourceString(
-            this@pageButtonMapper,
-            R.string.text_assign_single_tap_1x_double_tap_2x_and_t,
-        )
-    )
 }
 
 internal fun SettingsActivity.resetAllAppDataAndReturnToSetup() {

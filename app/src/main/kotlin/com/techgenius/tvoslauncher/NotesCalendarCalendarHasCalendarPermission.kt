@@ -372,9 +372,7 @@ internal fun NotesCalendarWidgets.formatEventShortWhen(c: Context?, ev: CalEvent
         (if (ev.allDay) "" else " " + tf.format(Date(ev.startMs)))
 }
 
-// =========================================================================
 // CALENDAR WIDGET CARD & MODAL
-// =========================================================================
 
 internal fun NotesCalendarWidgets.createCalendarWidgetCard(host: MainActivity?): View {
     val card = HomeDashboard.createBaseGlassCard(host, -0x9f5a06)

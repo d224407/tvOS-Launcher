@@ -156,7 +156,6 @@
     <string name="text_apps_settings" formatted="false">"Застосунки та налаштування"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Застосунки на базі Nuvio"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"Запитувати, хто дивиться, після пробудження"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Призначте дії для одинарного (1x), подвійного (2x) та потрійного (3x) натискання кожної кнопки пульта — наприклад, відкриття Панелі керування поверх вікон, Перемикача нещодавніх застосунків або будь-якого встановленого застосунку."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Призначте дії для одинарного (1x), подвійного (2x) та потрійного (3x) натискання"</string>
     <string name="text_audio" formatted="false">"Аудіо"</string>
     <string name="text_audio_track_222" formatted="false">"Аудіодоріжка (222)"</string>
@@ -200,7 +199,6 @@
     <string name="text_button_remapping" formatted="false">"ПЕРЕПРИЗНАЧЕННЯ КНОПОК"</string>
     <string name="text_by_default_live_news_automatically_syncs" formatted="false">"За замовчуванням «Новини наживо» автоматично синхронізуються з вибраною мовою лаунчера. Вибір країни вище задає окреме значення для віджета новин."</string>
     <string name="text_by_default_most_watched_automatically_sy" formatted="false">"За замовчуванням «Найпопулярніше» автоматично синхронізується з вибраною мовою інтерфейсу. Вибір будь-якої країни вище вмикає власний режим кількох країн."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w" formatted="false">"За замовчуванням «Час молитви» синхронізується з місцезнаходженням Погоди, вибраним під час налаштування або в параметрах Погоди. Знайдіть чи виберіть будь-яке місто вище, щоб задати окреме місцезнаходження для «Часу молитви»."</string>
     <string name="text_caffeine_desc" formatted="false">"Caffeine блокує режим простою Android і не дає Android TV автоматично вмикати Фоновий режим, залишаючи телевізор активним і запобігаючи переходу в сон."</string>
     <string name="text_caffeine_disabled" formatted="false">"Caffeine вимкнено."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and" formatted="false">"Caffeine увімкнено — телевізор залишатиметься активним і блокуватиме автоматичний фоновий режим / сон."</string>
@@ -214,7 +212,6 @@
     <string name="text_change_emoji" formatted="false">"Змінити емодзі"</string>
     <string name="text_change_model" formatted="false">"Змінити модель…"</string>
     <string name="text_change_name_of_input" formatted="false">"Змінити назву входу"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Змінює мову головного екрана, дати, погоди та налаштувань."</string>
     <string name="text_channel_down" formatted="false">"Попередній канал"</string>
     <string name="text_channel_up" formatted="false">"Наступний канал"</string>
     <string name="text_channels" formatted="false">"Канали"</string>
@@ -1078,7 +1075,6 @@
     <string name="text_use_my_location" formatted="false">"Використовувати моє місцезнаходження"</string>
     <string name="text_use_presentation" formatted="false">"Використовувати Презентацію"</string>
     <string name="text_used_clean" formatted="false">"% зайнято  ·  Очистити"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Використовується для погоди на Головному екрані та місцевих новин."</string>
     <string name="text_used_recent_apps" formatted="false">"% зайнято · Нещодавні застосунки"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"Використовує локальний ADB для надання дозволів і залишає ADB відкритим"</string>
     <string name="text_version" formatted="false">"Версія"</string>

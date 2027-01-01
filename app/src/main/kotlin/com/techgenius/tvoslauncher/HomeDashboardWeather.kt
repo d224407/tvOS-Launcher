@@ -52,9 +52,7 @@ internal fun HomeDashboard.setWidgetWeatherEnabled(c: Context?, en: Boolean) {
     prefs(c!!).edit()!!.putBoolean(KEY_W_WEATHER, en)!!.apply()
 }
 
-// -------------------------------------------------------------------------
 // WIDGET 4: WEATHER CARD
-// -------------------------------------------------------------------------
 internal fun HomeDashboard.createWeatherWidgetCard(host: MainActivity?, nav: NavBridge?): View {
     val card = createBaseGlassCard(host, -0x440dc)
 

@@ -96,9 +96,7 @@ internal fun NotesCalendarWidgets.saveNoteItems(c: Context?, items: List<NoteIte
     prefs(c!!)!!.edit()!!.putString(KEY_NOTES_ITEMS, arr.toString())!!.apply()
 }
 
-// =========================================================================
 // SHARED NOTES WIDGET CARD & MODAL
-// =========================================================================
 
 internal fun NotesCalendarWidgets.createNotesWidgetCard(host: MainActivity?): View {
     val card = HomeDashboard.createBaseGlassCard(host, -0x533eb)

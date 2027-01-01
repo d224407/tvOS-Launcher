@@ -54,9 +54,7 @@ internal fun HomeDashboard.setWidgetPrayerEnabled(c: Context?, en: Boolean) {
     prefs(c!!).edit()!!.putBoolean(KEY_W_PRAYER, en)!!.apply()
 }
 
-// =========================================================================
 // 0. LATEST RELEASES COUNTRY SETTINGS (AUTO UI-LANG SYNC + MULTI-COUNTRY)
-// =========================================================================
 
 internal fun HomeDashboard.defaultCountryForUiLang(c: Context?): String {
     val lang = I18n.getLang(c)
@@ -394,9 +392,7 @@ internal fun HomeDashboard.getPrayerLabels(c: Context?): Array<String?> {
     )
 }
 
-// -------------------------------------------------------------------------
 // WIDGET 1: PRAYER TIMES CARD
-// -------------------------------------------------------------------------
 internal fun HomeDashboard.createPrayerWidgetCard(host: MainActivity?): View {
     val card = createBaseGlassCard(host, -0xcb2c67)
     val col = LinearLayout(host)
@@ -644,9 +640,7 @@ internal fun HomeDashboard.getNewsCountrySummary(c: Context?): String? {
     return getNewsCountryDisplayName(getEffectiveNewsCountry(c))
 }
 
-// =========================================================================
 // 4. INTERACTIVE DETAIL DIALOGS FOR WIDGETS
-// =========================================================================
 
 internal fun HomeDashboard.showPrayerDialog(host: MainActivity?, onUpdated: Runnable?) {
     val d = createNativeGlassDialog(host)

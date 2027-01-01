@@ -270,9 +270,7 @@ internal fun HomeDashboard.normalizeTeamName(s: String?): String {
         .replace('ü', 'u')
 }
 
-// -------------------------------------------------------------------------
 // WIDGET 2: FOOTBALL MATCHES CARD (WITH CLUB LOGOS & LIVE SCORES)
-// -------------------------------------------------------------------------
 internal fun HomeDashboard.createFootballWidgetCard(host: MainActivity?): View {
     val card = createBaseGlassCard(host, -0xc74208)
     val col = LinearLayout(host)

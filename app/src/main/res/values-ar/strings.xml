@@ -39,7 +39,6 @@
     <string name="text_apps_825c0a" formatted="false">"التطبيقات"</string>
     <string name="text_apps_ebb18e" formatted="false">"تطبيقات"</string>
     <string name="text_apps_using_nuvio" formatted="false">"التطبيقات التي تستخدم Nuvio"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"عيّن إجراءات الضغطة الواحدة (1x) والمزدوجة (2x) والثلاثية (3x) لكل زر في الريموت — مثل فتح لوحة التحكم أو مبدل التطبيقات الحديثة أو أي تطبيق."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"تعيين إجراءات الضغطة الواحدة (1x) والمزدوجة (2x) والثلاثية (3x)"</string>
     <string name="text_audio" formatted="false">"الصوت"</string>
     <string name="text_automatic_from_internet" formatted="false">"تلقائي (عبر الإنترنت)"</string>
@@ -52,7 +51,6 @@
     <string name="text_center" formatted="false">"وسط"</string>
     <string name="text_change_app_icon" formatted="false">"تغيير أيقونة التطبيق"</string>
     <string name="text_change_name_of_input" formatted="false">"تغيير اسم المدخل"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"يغير اللغة في الشاشة الرئيسية والتاريخ والطقس والإعدادات."</string>
     <string name="text_check_for_updates" formatted="false">"التحقق من وجود تحديثات"</string>
     <string name="text_check_now" formatted="false">"تحقق الآن ›"</string>
     <string name="text_check_permissions" formatted="false">"التحقق من الأذونات"</string>
@@ -266,7 +264,6 @@
     <string name="text_use_automatic_location" formatted="false">"استخدام الموقع التلقائي"</string>
     <string name="text_use_custom_background" formatted="false">"استخدام الخلفية المخصصة"</string>
     <string name="text_use_my_location" formatted="false">"استخدام موقعي"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"يُستخدم للطقس على الشاشة الرئيسية والأخبار المحلية."</string>
     <string name="text_used_recent_apps" formatted="false">"% · التطبيقات الحديثة"</string>
     <string name="text_version" formatted="false">"الإصدار"</string>
     <string name="text_version_info" formatted="false">"معلومات الإصدار"</string>
@@ -944,7 +941,6 @@
     <string name="text_button_remapping">"إعادة تعيين الأزرار"</string>
     <string name="text_by_default_live_news_automatically_syncs">"افتراضيًا، تتم مزامنة الأخبار المباشرة تلقائيًا مع لغة المشغّل المختارة. يؤدي اختيار بلد أعلاه إلى تجاوز ذلك لأداة الأخبار."</string>
     <string name="text_by_default_most_watched_automatically_sy">"افتراضيًا، تتم مزامنة الأكثر مشاهدة تلقائيًا مع لغة الواجهة المختارة. يؤدي اختيار أي بلد أعلاه إلى التبديل إلى الوضع المخصص متعدد البلدان."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"افتراضيًا، تتم مزامنة مواقيت الصلاة مع موقع الطقس المختار أثناء الإعداد أو في إعدادات الطقس. ابحث أو اختر أي مدينة أعلاه لتعيين موقع منفصل لمواقيت الصلاة."</string>
     <string name="text_caffeine_desc">"يعطّل Caffeine وضع الخمول في Android ويمنع تشغيل الوضع المحيطي التلقائي في Android TV، مما يُبقي التلفاز نشطًا ويمنعه من الدخول في وضع السكون."</string>
     <string name="text_caffeine_disabled">"تم تعطيل Caffeine."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"تم تفعيل Caffeine — سيبقى التلفاز نشطًا ويحظر الوضع المحيطي / السكون التلقائي."</string>

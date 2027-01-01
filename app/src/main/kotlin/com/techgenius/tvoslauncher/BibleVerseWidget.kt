@@ -269,9 +269,7 @@ object BibleVerseWidget {
         return sb.toString()
     }
 
-    // =========================================================================
     // WIDGET CARD & LIQUID GLASS MODAL
-    // =========================================================================
 
     fun createBibleWidgetCard(host: MainActivity?): View {
         val card = HomeDashboard.createBaseGlassCard(host, -0xa61f5)

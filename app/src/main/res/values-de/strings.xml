@@ -38,7 +38,6 @@
     <string name="text_applications" formatted="false">"Anwendungen"</string>
     <string name="text_apps_ebb18e" formatted="false">"Apps"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Apps, die Nuvio nutzen"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Weisen Sie jeder Taste Einfach- (1x), Doppel- (2x) und Dreifachdruck-Aktionen (3x) zu — z. B. Kontrollzentrum, App-Umschalter oder eine beliebige App."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Einfach- (1x), Doppel- (2x) und Dreifachdruck-Aktionen (3x) zuweisen"</string>
     <string name="text_automatic_from_internet" formatted="false">"Automatisch (aus dem Internet)"</string>
     <string name="text_automatic_updates" formatted="false">"Automatische Updates"</string>
@@ -50,7 +49,6 @@
     <string name="text_center" formatted="false">"Mitte"</string>
     <string name="text_change_app_icon" formatted="false">"App-Symbol ändern"</string>
     <string name="text_change_name_of_input" formatted="false">"Eingangsname ändern"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Ändert die Sprache auf dem Startbildschirm, bei Datum, Wetter und Einstellungen."</string>
     <string name="text_check_for_updates" formatted="false">"Nach Updates suchen"</string>
     <string name="text_check_now" formatted="false">"Jetzt prüfen ›"</string>
     <string name="text_check_permissions" formatted="false">"Berechtigungen prüfen"</string>
@@ -259,7 +257,6 @@
     <string name="text_use_automatic_location" formatted="false">"Automatischen Standort verwenden"</string>
     <string name="text_use_custom_background" formatted="false">"Benutzerdefinierten Hintergrund verwenden"</string>
     <string name="text_use_my_location" formatted="false">"Meinen Standort verwenden"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Wird für das Wetter auf dem Startbildschirm und lokale Schlagzeilen verwendet."</string>
     <string name="text_used_recent_apps" formatted="false">"% · Letzte Apps"</string>
     <string name="text_version_info" formatted="false">"VERSIONSINFO"</string>
     <string name="text_weather" formatted="false">"Wetter"</string>
@@ -938,7 +935,6 @@
     <string name="text_button_remapping">"TASTENBELEGUNG"</string>
     <string name="text_by_default_live_news_automatically_syncs">"Standardmäßig werden die Live-Nachrichten automatisch mit der gewählten Launcher-Sprache synchronisiert. Wenn Sie oben ein Land auswählen, wird dies für das Nachrichten-Widget überschrieben."</string>
     <string name="text_by_default_most_watched_automatically_sy">"Standardmäßig wird „Meistgesehen“ automatisch mit der gewählten UI-Sprache synchronisiert. Die Auswahl eines Landes oben wechselt in den benutzerdefinierten Mehrländermodus."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"Standardmäßig werden die Gebetszeiten mit dem bei der Einrichtung oder in den Wetter-Einstellungen gewählten Standort synchronisiert. Suchen oder wählen Sie oben eine Stadt, um einen eigenen Standort für Gebetszeiten festzulegen."</string>
     <string name="text_caffeine_desc">"Caffeine verhindert den Ruhemodus von Android sowie das automatische Aktivieren des Ambient-Modus von Android TV, sodass Ihr Fernseher wach bleibt und nicht in den Stand-by geht."</string>
     <string name="text_caffeine_disabled">"Caffeine deaktiviert."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"Caffeine aktiviert — Der Fernseher bleibt wach und blockiert den automatischen Ambient- und Ruhemodus."</string>

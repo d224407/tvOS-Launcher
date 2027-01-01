@@ -39,7 +39,6 @@
     <string name="text_apps_825c0a" formatted="false">"アプリ"</string>
     <string name="text_apps_ebb18e" formatted="false">"アプリ"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Nuvio を使うアプリ"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"各リモコンボタンにシングル(1x)・ダブル(2x)・トリプルタップ(3x)の動作を割り当てて、コントロールパネルや最近のアプリ、任意のアプリを開けます。"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"シングル(1x)、ダブル(2x)、トリプルタップ(3x)の動作を割り当て"</string>
     <string name="text_audio" formatted="false">"オーディオ"</string>
     <string name="text_automatic_from_internet" formatted="false">"自動（インターネットから）"</string>
@@ -52,7 +51,6 @@
     <string name="text_center" formatted="false">"中央"</string>
     <string name="text_change_app_icon" formatted="false">"アプリアイコンを変更"</string>
     <string name="text_change_name_of_input" formatted="false">"入力の名前を変更"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"ホーム画面、日付、天気、設定の表示言語を変更します。"</string>
     <string name="text_check_for_updates" formatted="false">"アップデートを確認"</string>
     <string name="text_check_now" formatted="false">"今すぐ確認 ›"</string>
     <string name="text_check_permissions" formatted="false">"権限を確認"</string>
@@ -266,7 +264,6 @@
     <string name="text_use_automatic_location" formatted="false">"自動位置情報を使用"</string>
     <string name="text_use_custom_background" formatted="false">"カスタム背景を使用"</string>
     <string name="text_use_my_location" formatted="false">"現在地を使用"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"ホーム画面の天気とローカルニュースに使用されます。"</string>
     <string name="text_used_recent_apps" formatted="false">"% · 最近のアプリ"</string>
     <string name="text_version" formatted="false">"バージョン"</string>
     <string name="text_version_info" formatted="false">"バージョン情報"</string>
@@ -944,7 +941,6 @@
     <string name="text_button_remapping">"ボタン割り当て"</string>
     <string name="text_by_default_live_news_automatically_syncs">"既定では、ライブニュースは選択したランチャーの言語と自動同期します。上で国を選択すると、ニュースウィジェットにその国が優先適用されます。"</string>
     <string name="text_by_default_most_watched_automatically_sy">"既定では、「人気の作品」は選択した UI 言語と自動同期します。上で国を選択すると、カスタム複数国モードに切り替わります。"</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"既定では、礼拝時刻は初期設定または天気設定で選んだ地域と同期します。上で都市を検索または選択すると、礼拝時刻用に別の地域を設定できます。"</string>
     <string name="text_caffeine_desc">"Caffeine は Android のアイドルモードを無効化し、Android TV の自動アンビエントモードが起動しないようにして、TV をスリープさせず常時起動状態に保ちます。"</string>
     <string name="text_caffeine_disabled">"Caffeine を無効にしました。"</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"Caffeine を有効にしました — TV はスリープせず、自動アンビエント / スリープモードをブロックします。"</string>

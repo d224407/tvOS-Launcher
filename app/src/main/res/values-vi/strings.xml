@@ -328,7 +328,6 @@
     <string name="text_apps_settings" formatted="false">"Ứng dụng &amp; Cài đặt"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Ứng dụng dùng Nuvio"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"Hỏi ai đang xem khi đánh thức"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Gán thao tác nhấn một lần (1x), hai lần (2x) và ba lần (3x) cho từng nút điều khiển — như mở lớp phủ Bảng điều khiển, lớp phủ chuyển ứng dụng gần đây hoặc bất kỳ ứng dụng đã cài nào."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Gán thao tác nhấn một lần (1x), hai lần (2x) &amp; ba lần (3x)"</string>
     <string name="text_audio" formatted="false">"Âm thanh"</string>
     <string name="text_audio_track_222" formatted="false">"Bản âm thanh (222)"</string>
@@ -372,7 +371,6 @@
     <string name="text_button_remapping" formatted="false">"GÁN LẠI NÚT"</string>
     <string name="text_by_default_live_news_automatically_syncs" formatted="false">"Mặc định, Tin tức trực tiếp tự đồng bộ với ngôn ngữ launcher bạn chọn. Chọn quốc gia ở trên để dùng lựa chọn riêng cho tiện ích Tin tức."</string>
     <string name="text_by_default_most_watched_automatically_sy" formatted="false">"Mặc định, Xem nhiều nhất tự đồng bộ với ngôn ngữ giao diện bạn chọn. Chọn bất kỳ quốc gia nào ở trên để chuyển sang chế độ nhiều quốc gia tùy chỉnh."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w" formatted="false">"Mặc định, Giờ cầu nguyện đồng bộ với vị trí Thời tiết đã chọn khi thiết lập hoặc trong cài đặt Thời tiết. Tìm hoặc chọn thành phố bất kỳ ở trên để đặt vị trí riêng cho Giờ cầu nguyện."</string>
     <string name="text_caffeine_desc" formatted="false">"Caffeine chặn chế độ nghỉ của Android và không cho Android TV tự bật Chế độ không gian, giữ TV luôn thức và ngăn TV chuyển sang chế độ ngủ."</string>
     <string name="text_caffeine_disabled" formatted="false">"Đã tắt Caffeine."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and" formatted="false">"Đã bật Caffeine — TV sẽ luôn thức và chặn tự động vào Chế độ không gian / ngủ."</string>
@@ -386,7 +384,6 @@
     <string name="text_change_emoji" formatted="false">"Đổi emoji"</string>
     <string name="text_change_model" formatted="false">"Đổi mẫu TV…"</string>
     <string name="text_change_name_of_input" formatted="false">"Đổi tên đầu vào"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Đổi ngôn ngữ trên màn hình chính, ngày tháng, thời tiết và cài đặt."</string>
     <string name="text_channel_down" formatted="false">"Giảm kênh"</string>
     <string name="text_channel_up" formatted="false">"Kênh tiếp theo"</string>
     <string name="text_channels" formatted="false">"Kênh"</string>
@@ -1229,7 +1226,6 @@
     <string name="text_use_my_location" formatted="false">"Dùng vị trí của tôi"</string>
     <string name="text_use_presentation" formatted="false">"Dùng trình chiếu"</string>
     <string name="text_used_clean" formatted="false">"% đã dùng  ·  Dọn dẹp"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Dùng cho thời tiết trên màn hình chính và tin nổi bật địa phương."</string>
     <string name="text_used_recent_apps" formatted="false">"% đã dùng · Ứng dụng gần đây"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"Dùng ADB cục bộ để cấp quyền và giữ ADB mở"</string>
     <string name="text_version" formatted="false">"Phiên bản"</string>

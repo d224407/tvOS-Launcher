@@ -39,7 +39,6 @@
     <string name="text_apps_825c0a" formatted="false">"应用"</string>
     <string name="text_apps_ebb18e" formatted="false">"个应用"</string>
     <string name="text_apps_using_nuvio" formatted="false">"使用 Nuvio 的应用"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"为每个遥控器按键分配单击 (1x)、双击 (2x) 和三击 (3x) 操作 — 例如打开控制中心、最近应用切换器或任意已安装应用。"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"分配单击 (1x)、双击 (2x) 和三击 (3x) 操作"</string>
     <string name="text_audio" formatted="false">"音频"</string>
     <string name="text_automatic_from_internet" formatted="false">"自动（通过网络）"</string>
@@ -52,7 +51,6 @@
     <string name="text_center" formatted="false">"居中"</string>
     <string name="text_change_app_icon" formatted="false">"更改应用图标"</string>
     <string name="text_change_name_of_input" formatted="false">"更改输入源名称"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"更改主屏幕、日期、天气和设置中的显示语言。"</string>
     <string name="text_check_for_updates" formatted="false">"检查更新"</string>
     <string name="text_check_now" formatted="false">"立即检查 ›"</string>
     <string name="text_check_permissions" formatted="false">"检查权限"</string>
@@ -266,7 +264,6 @@
     <string name="text_use_automatic_location" formatted="false">"使用自动定位"</string>
     <string name="text_use_custom_background" formatted="false">"使用自定义背景"</string>
     <string name="text_use_my_location" formatted="false">"使用我的位置"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"用于主屏幕天气显示和本地资讯。"</string>
     <string name="text_used_recent_apps" formatted="false">"% · 最近使用的应用"</string>
     <string name="text_version" formatted="false">"版本"</string>
     <string name="text_version_info" formatted="false">"版本信息"</string>
@@ -944,7 +941,6 @@
     <string name="text_button_remapping">"按键重映射"</string>
     <string name="text_by_default_live_news_automatically_syncs">"默认情况下，实时新闻会自动同步您所选的启动器语言。在上方选择国家/地区将覆盖新闻小组件的语言设置。"</string>
     <string name="text_by_default_most_watched_automatically_sy">"默认情况下，“最多观看”会自动同步您所选的界面语言。在上方选择任意国家/地区将切换为自定义多国家/地区模式。"</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"默认情况下，礼拜时间会同步初始化或天气设置中所选的天气位置。在上方搜索或选择任意城市，即可为礼拜时间单独设置位置。"</string>
     <string name="text_caffeine_desc">"Caffeine 可阻止 Android 进入空闲状态并防止 Android TV 自动开启环境模式，使电视保持唤醒状态而不进入休眠。"</string>
     <string name="text_caffeine_disabled">"已关闭 Caffeine。"</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"已开启 Caffeine — 电视将保持唤醒并阻止自动进入环境模式 / 休眠。"</string>

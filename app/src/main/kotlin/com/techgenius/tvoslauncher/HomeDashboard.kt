@@ -364,9 +364,7 @@ object HomeDashboard {
     // A single day ("dates=YYYYMMDD") and no dates param (the league's current window) still work.
     internal val FOOTBALL_DAYS_AHEAD = 7
 
-    // -------------------------------------------------------------------------
     // WIDGET 3: LATEST RELEASES / POPULAR CARD
-    // -------------------------------------------------------------------------
     internal var sReleaseIdx = 0
 
     internal var sMemCricket: List<CricketMatch?> = ArrayList<CricketMatch?>()
@@ -383,16 +381,12 @@ object HomeDashboard {
     internal var sNewsRetryTask: Runnable? = null
     internal val NEWS_BOOT_RETRY_MS = longArrayOf(2000L, 3500L, 5000L, 8000L, 12000L)
 
-    // -------------------------------------------------------------------------
     // WIDGET 7: TOP MOVIES / WEB SERIES CARD
-    // -------------------------------------------------------------------------
     internal var sMemTopMedia: List<Suggestions.Item?> = ArrayList<Suggestions.Item?>()
     internal var sTopMediaLastTs = 0L
     internal var sTopMediaIdx = 0
 
-    // -------------------------------------------------------------------------
     // WIDGET: NOW IN CINEMAS (data in NowInCinemas.java)
-    // -------------------------------------------------------------------------
 
     /** Empty results are not asked again for this long (per country/language/source). */
     @Volatile internal var sCinemaEmptySig: String? = null
@@ -405,9 +399,7 @@ object HomeDashboard {
         fun onResult(items: List<Suggestions.Item?>?)
     }
 
-    // =========================================================================
     // 1. PRAYER TIMES MODEL & FETCHER
-    // =========================================================================
 
     class PrayerData {
         var city: String? = ""
@@ -424,9 +416,7 @@ object HomeDashboard {
         fun onResult(data: PrayerData?)
     }
 
-    // =========================================================================
     // 2. FOOTBALL MATCHES MODEL & FETCHER
-    // =========================================================================
 
     class MatchItem {
         var id: String? = ""
@@ -448,9 +438,7 @@ object HomeDashboard {
         fun onResult(matches: List<MatchItem?>?)
     }
 
-    // =========================================================================
     // 3. DASHBOARD ROW UI BUILDER
-    // =========================================================================
 
     internal fun dp(c: Context, v: Int): Int {
         return Math.round(v * c.getResources()!!.getDisplayMetrics()!!.density)
@@ -528,9 +516,7 @@ object HomeDashboard {
         return card
     }
 
-    // -------------------------------------------------------------------------
     // WIDGET 5: LIVE CRICKET SCORES CARD
-    // -------------------------------------------------------------------------
     class CricketMatch {
         var series: String? = ""
         var team1: String? = ""
@@ -541,9 +527,7 @@ object HomeDashboard {
         var isLive = false
     }
 
-    // -------------------------------------------------------------------------
     // WIDGET 6: LIVE NEWS CARD
-    // -------------------------------------------------------------------------
     class NewsHeadline {
         var title: String? = ""
         var source: String? = ""
@@ -555,9 +539,7 @@ object HomeDashboard {
         fun onResult(films: List<NowInCinemas.Film?>?, failed: Boolean)
     }
 
-    // -------------------------------------------------------------------------
     // WIDGET 11: RAM CLEANUP & USAGE CARD
-    // -------------------------------------------------------------------------
     internal class RamRingView(c: Context?) : View(c) {
         internal val trackPaint = android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)
         internal val arcPaint = android.graphics.Paint(android.graphics.Paint.ANTI_ALIAS_FLAG)

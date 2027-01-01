@@ -169,7 +169,6 @@
     <string name="text_apps_settings" formatted="false">"Apps &amp; Settings"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Apps using Nuvio"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"Ask who is watching on wake"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Assign Single Tap (1x), Double Tap (2x) and Triple Tap (3x) actions for each remote button — such as opening the Control Panel overlay, the Recent Apps Switcher overlay, or any installed app."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Assign Single Tap (1x), Double Tap (2x) &amp; Triple Tap (3x) actions"</string>
     <string name="text_audio" formatted="false">"Audio"</string>
     <string name="text_audio_track_222" formatted="false">"Audio Track (222)"</string>
@@ -213,7 +212,6 @@
     <string name="text_button_remapping" formatted="false">"BUTTON REMAPPING"</string>
     <string name="text_by_default_live_news_automatically_syncs" formatted="false">"By default, Live News automatically syncs with your selected launcher language. Selecting a country above overrides it for the News widget."</string>
     <string name="text_by_default_most_watched_automatically_sy" formatted="false">"By default, Most Watched automatically syncs with your selected UI language. Selecting any country above switches to custom multi-country mode."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w" formatted="false">"By default, Prayer Times syncs with the Weather location chosen during setup or in Weather settings. Search or pick any city above to set a separate location for Prayer Times."</string>
     <string name="text_caffeine_desc" formatted="false">"Caffeine denies Android's idle mode and prevents Android TV's automatic Ambient Mode from turning on, keeping your TV awake and preventing it from going to sleep."</string>
     <string name="text_caffeine_disabled" formatted="false">"Caffeine disabled."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and" formatted="false">"Caffeine enabled — TV will stay awake and block automatic Ambient / sleep mode."</string>
@@ -227,7 +225,6 @@
     <string name="text_change_emoji" formatted="false">"Change Emoji"</string>
     <string name="text_change_model" formatted="false">"Change Model…"</string>
     <string name="text_change_name_of_input" formatted="false">"Change name of input"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Changes the words on the home screen, date, weather and settings."</string>
     <string name="text_channel_down" formatted="false">"Channel Down"</string>
     <string name="text_channel_up" formatted="false">"Channel Up"</string>
     <string name="text_channels" formatted="false">"Channels"</string>
@@ -1091,7 +1088,6 @@
     <string name="text_use_my_location" formatted="false">"Use My Location"</string>
     <string name="text_use_presentation" formatted="false">"Use Presentation"</string>
     <string name="text_used_clean" formatted="false">"% used  ·  Clean"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Used for the weather on the home screen and local headlines."</string>
     <string name="text_used_recent_apps" formatted="false">"% used · Recent Apps"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"Uses local ADB to grant permissions and keeps ADB open"</string>
     <string name="text_version" formatted="false">"Version"</string>

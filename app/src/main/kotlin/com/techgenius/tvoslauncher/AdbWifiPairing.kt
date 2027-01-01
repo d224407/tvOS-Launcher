@@ -72,9 +72,7 @@ internal fun AdbWifi.setWifiPaired(c: Context?, paired: Boolean) {
     prefs(c)!!.edit()!!.putBoolean(KEY_WIFI_PAIRED, paired)!!.apply()
 }
 
-// =========================================================================
 // WIRELESS DEBUGGING PAIRING (adb pair host:port code)
-// =========================================================================
 
 internal fun AdbWifi.pairAsync(c: Context?, host: String?, port: Int, pairingCode: String?, cb: PairCallback?) {
     Thread(
@@ -315,9 +313,7 @@ internal fun AdbWifi.startPairingOverlay(
     return true
 }
 
-// =========================================================================
 // INTERACTIVE ADB WIFI PAIRING UI + CHROMECAST / ANDROID 14 INSTRUCTIONS
-// =========================================================================
 
 internal fun AdbWifi.showPairingDialog(activity: Activity?, onPairedAndGranted: Runnable?) {
     if (activity == null || activity.isFinishing()) return

@@ -120,12 +120,6 @@ internal fun SettingsActivity.pageWeather() {
         )
     }
 
-    infoNote(
-        I18n.resourceString(
-            this@pageWeather,
-            R.string.text_used_for_the_weather_on_the_home_screen,
-        )
-    )
 }
 
 // ================================================================ Dialog Helpers

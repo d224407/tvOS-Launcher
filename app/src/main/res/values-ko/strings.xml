@@ -54,7 +54,6 @@
     <string name="text_center" formatted="false">"가운데"</string>
     <string name="text_change_app_icon" formatted="false">"앱 아이콘 변경"</string>
     <string name="text_change_name_of_input" formatted="false">"입력 이름 변경"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"홈 화면, 날짜, 날씨 및 설정의 표시 언어를 변경합니다."</string>
     <string name="text_check_for_updates" formatted="false">"업데이트 확인"</string>
     <string name="text_check_now" formatted="false">"지금 확인 ›"</string>
     <string name="text_check_permissions" formatted="false">"권한 확인"</string>
@@ -248,7 +247,6 @@
     <string name="text_use_automatic_location" formatted="false">"자동 위치 사용"</string>
     <string name="text_use_custom_background" formatted="false">"사용자 지정 배경 사용"</string>
     <string name="text_use_my_location" formatted="false">"내 위치 사용"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"홈 화면의 날씨 및 지역 뉴스에 사용됩니다."</string>
     <string name="text_used_recent_apps" formatted="false">"% · 최근 앱"</string>
     <string name="text_version" formatted="false">"버전"</string>
     <string name="text_version_info" formatted="false">"버전 정보"</string>
@@ -899,7 +897,6 @@
     <string name="text_appearance">"화면 스타일"</string>
     <string name="text_apps_settings">"앱 및 설정"</string>
     <string name="text_ask_who_is_watching_on_wake">"화면 켜질 때 시청자 묻기"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t">"리모컨의 각 버튼에 한 번 누르기(1x), 두 번 누르기(2x), 세 번 누르기(3x) 동작을 지정합니다 — 제어판 오버레이, 최근 앱 전환기 오버레이 또는 설치된 앱 열기 등."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl">"한 번(1x), 두 번(2x) 및 세 번(3x) 누르기 동작 지정"</string>
     <string name="text_audio_track_222">"오디오 트랙 (222)"</string>
     <string name="text_auto_change_interval">"자동 변경 간격"</string>
@@ -928,7 +925,6 @@
     <string name="text_button_remapping">"버튼 다시 매핑"</string>
     <string name="text_by_default_live_news_automatically_syncs">"기본적으로 실시간 뉴스는 선택한 런처 언어와 자동으로 동기화됩니다. 위에서 국가를 선택하면 뉴스 위젯에 우선 적용됩니다."</string>
     <string name="text_by_default_most_watched_automatically_sy">"기본적으로 인기 콘텐츠는 선택한 UI 언어와 자동으로 동기화됩니다. 위에서 국가를 선택하면 사용자 지정 다중 국가 모드로 전환됩니다."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"기본적으로 기도 시간은 초기 설정 또는 날씨 설정에서 선택한 날씨 위치와 동기화됩니다. 위에서 도시를 검색하거나 선택하여 기도 시간용 별도 위치를 지정할 수 있습니다."</string>
     <string name="text_caffeine_desc">"카페인 모드는 Android의 유휴 모드를 차단하고 Android TV의 자동 앰비언트 모드 전환을 방지하여 TV가 절전 상태로 들어가지 않고 계속 켜져 있도록 합니다."</string>
     <string name="text_caffeine_disabled">"카페인 모드가 비활성화되었습니다."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"카페인 모드가 활성화되었습니다 — TV가 켜진 상태를 유지하며 자동 앰비언트 / 절전 모드를 차단합니다."</string>

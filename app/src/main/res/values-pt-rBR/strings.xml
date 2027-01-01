@@ -708,7 +708,6 @@
     <string name="text_apps_settings">"Aplicativos e Configurações"</string>
     <string name="text_apps_using_nuvio">"Aplicativos usando o Nuvio"</string>
     <string name="text_ask_who_is_watching_on_wake">"Perguntar quem está assistindo ao ligar"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t">"Atribua ações de Toque Simples (1x), Toque Duplo (2x) e Toque Triplo (3x) para cada botão do controle — como abrir a sobreposição do Painel de Controle, o Alternador de Aplicativos Recentes ou qualquer aplicativo instalado."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl">"Atribuir ações de Toque Simples (1x), Toque Duplo (2x) e Toque Triplo (3x)"</string>
     <string name="text_audio">"Áudio"</string>
     <string name="text_audio_track_222">"Faixa de Áudio (222)"</string>
@@ -751,7 +750,6 @@
     <string name="text_button_remapping">"REMAPEAMENTO DE BOTÕES"</string>
     <string name="text_by_default_live_news_automatically_syncs">"Por padrão, Notícias ao Vivo sincroniza automaticamente com o idioma selecionado do launcher. Selecionar um país acima substitui isso para o widget de Notícias."</string>
     <string name="text_by_default_most_watched_automatically_sy">"Por padrão, Mais Assistidos sincroniza automaticamente com o idioma selecionado da interface. Selecionar qualquer país acima alterna para o modo personalizado de vários países."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"Por padrão, Horários de Oração sincroniza com a localização do Clima escolhida na configuração ou nas configurações do Clima. Pesquise ou escolha qualquer cidade acima para definir um local separado para Horários de Oração."</string>
     <string name="text_caffeine_desc">"O Caffeine impede o modo ocioso do Android e evita que o Modo Ambiente automático do Android TV seja ativado, mantendo sua TV ligada e evitando que ela entre em suspensão."</string>
     <string name="text_caffeine_disabled">"Caffeine desativado."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"Caffeine ativado — a TV permanecerá ligada e bloqueará o Modo Ambiente / suspensão automático."</string>
@@ -765,7 +763,6 @@
     <string name="text_change_emoji">"Alterar Emoji"</string>
     <string name="text_change_model">"Alterar Modelo…"</string>
     <string name="text_change_name_of_input">"Alterar nome da entrada"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat">"Altera os textos na tela inicial, data, clima e configurações."</string>
     <string name="text_channel_down">"Canal Anterior"</string>
     <string name="text_channel_up">"Próximo Canal"</string>
     <string name="text_channels">"Canais"</string>
@@ -1582,7 +1579,6 @@
     <string name="text_use_my_location">"Usar minha localização"</string>
     <string name="text_use_presentation">"Usar Apresentação"</string>
     <string name="text_used_clean" formatted="false">"% usado  ·  Limpar"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen">"Usado para o clima na tela inicial e manchetes locais."</string>
     <string name="text_uses_local_adb_to_grant_permissions_and">"Usa ADB local para conceder permissões e mantém o ADB aberto"</string>
     <string name="text_version">"Versão"</string>
     <string name="text_version_info">"INFORMAÇÕES DA VERSÃO"</string>

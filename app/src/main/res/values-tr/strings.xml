@@ -146,7 +146,6 @@
     <string name="text_apps_settings" formatted="false">"Uygulamalar ve Ayarlar"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Nuvio kullanan uygulamalar"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"TV açıldığında kimin izlediğini sor"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Her kumanda düğmesi için Tek Basış (1x), Çift Basış (2x) ve Üçlü Basış (3x) eylemleri atayın — örneğin Denetim Paneli katmanını, Son Uygulamalar Değiştiricisi katmanını veya yüklü herhangi bir uygulamayı açın."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Tek Basış (1x), Çift Basış (2x) ve Üçlü Basış (3x) eylemleri atayın"</string>
     <string name="text_audio" formatted="false">"Ses"</string>
     <string name="text_audio_track_222" formatted="false">"Ses Parçası / Dil (222)"</string>
@@ -189,7 +188,6 @@
     <string name="text_button_remapping" formatted="false">"DÜĞME YENİDEN EŞLEME"</string>
     <string name="text_by_default_live_news_automatically_syncs" formatted="false">"Varsayılan olarak Canlı Haberler widget'ı seçili başlatıcı diliyle otomatik eşitlenir. Yukarıdan bir ülke seçtiğinizde Haberler widget'ı o ülkenin haberlerini gösterir."</string>
     <string name="text_by_default_most_watched_automatically_sy" formatted="false">"Varsayılan olarak Çok İzlenenler widget'ı seçili arayüz diliyle otomatik eşitlenir. Yukarıdan ülke seçtiğinizde özel çoklu ülke moduna geçilir."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w" formatted="false">"Varsayılan olarak Namaz Vakitleri, ilk kurulumda veya Hava Durumu ayarlarında seçilen konumla eşitlenir. Namaz Vakitleri için ayrı bir konum belirlemek üzere yukarıdan şehir arayabilir veya seçebilirsiniz."</string>
     <string name="text_caffeine_desc" formatted="false">"Caffeine, Android'in boşta kalma (idle) modunu reddeder ve Android TV'nin otomatik Ortam Modu'nun açılmasını engelleyerek TV'nizi uyanık tutar ve uykuya geçmesini önler."</string>
     <string name="text_caffeine_disabled" formatted="false">"Caffeine devre dışı bırakıldı."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and" formatted="false">"Caffeine etkinleştirildi — TV uyanık kalacak ve otomatik Ortam / uyku modunu engelleyecek."</string>
@@ -203,7 +201,6 @@
     <string name="text_change_emoji" formatted="false">"Emojiyi Değiştir"</string>
     <string name="text_change_model" formatted="false">"Modeli Değiştir…"</string>
     <string name="text_change_name_of_input" formatted="false">"Girişin adını değiştirin"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Ana ekrandaki, tarihteki, hava durumundaki ve ayarlardaki dili değiştirir."</string>
     <string name="text_channel_down" formatted="false">"Kanal Aşağı"</string>
     <string name="text_channel_up" formatted="false">"Kanal Yukarı"</string>
     <string name="text_channels" formatted="false">"Kanallar"</string>
@@ -1028,7 +1025,6 @@
     <string name="text_use_my_location" formatted="false">"Konumumu Kullan"</string>
     <string name="text_use_presentation" formatted="false">"Sunumu Kullan"</string>
     <string name="text_used_clean" formatted="false">"% kullanımda  ·  Temizle"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Ana ekrandaki hava durumu ve yerel haberler için kullanılır."</string>
     <string name="text_used_recent_apps" formatted="false">"% kullanımda · Son Uygulamalar"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"İzinleri vermek için yerel ADB'yi kullanır ve ADB'yi açık tutar"</string>
     <string name="text_version" formatted="false">"Sürüm"</string>

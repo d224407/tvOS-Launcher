@@ -52,7 +52,6 @@
     <string name="text_center" formatted="false">"Mitten"</string>
     <string name="text_change_app_icon" formatted="false">"Ändra appikon"</string>
     <string name="text_change_name_of_input" formatted="false">"Ändra namn på ingång"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Ändrar språket på hemskärmen, datum, väder och inställningar."</string>
     <string name="text_check_for_updates" formatted="false">"Sök efter uppdateringar"</string>
     <string name="text_check_now" formatted="false">"Sök nu ›"</string>
     <string name="text_check_permissions" formatted="false">"Kontrollera behörigheter"</string>
@@ -240,7 +239,6 @@
     <string name="text_use_automatic_location" formatted="false">"Använd automatisk plats"</string>
     <string name="text_use_custom_background" formatted="false">"Använd anpassad bakgrund"</string>
     <string name="text_use_my_location" formatted="false">"Använd min plats"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Används för vädret på hemskärmen och lokala nyheter."</string>
     <string name="text_used_recent_apps" formatted="false">"% · Senaste appar"</string>
     <string name="text_version_info" formatted="false">"VERSIONSINFORMATION"</string>
     <string name="text_weather" formatted="false">"Väder"</string>
@@ -890,7 +888,6 @@
     <string name="text_apps_ebb18e">"appar"</string>
     <string name="text_apps_settings">"Appar &amp; Inställningar"</string>
     <string name="text_ask_who_is_watching_on_wake">"Fråga vem som tittar vid uppvakning"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t">"Tilldela åtgärder för enkeltryck (1x), dubbeltryck (2x) och trippeltryck (3x) för varje fjärrkontrollsknapp — till exempel att öppna Kontrollpanelen, växlaren för senaste appar eller valfri installerad app."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl">"Tilldela åtgärder för enkeltryck (1x), dubbeltryck (2x) &amp; trippeltryck (3x)"</string>
     <string name="text_audio_track_222">"Ljudspår (222)"</string>
     <string name="text_auto">"Auto"</string>
@@ -920,7 +917,6 @@
     <string name="text_button_remapping">"OMMAPPNING AV KNAPPAR"</string>
     <string name="text_by_default_live_news_automatically_syncs">"Som standard synkas Direktsända nyheter automatiskt med ditt valda språk för launchern. Om du väljer ett land ovan åsidosätts detta för nyhetswidgeten."</string>
     <string name="text_by_default_most_watched_automatically_sy">"Som standard synkas Mest sett automatiskt med ditt valda gränssnittsspråk. Om du väljer ett land ovan aktiveras anpassat flerlandsläge."</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"Som standard synkas Bönetider med väderplatsen som valts vid installationen eller i väderinställningarna. Sök eller välj valfri stad ovan för att ange en separat plats för Bönetider."</string>
     <string name="text_caffeine_desc">"Caffeine blockerar Androids viloläge och förhindrar att Android TV:s automatiska Ambient-läge aktiveras, så att din TV hålls vaken och inte går i viloläge."</string>
     <string name="text_caffeine_disabled">"Caffeine inaktiverat."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"Caffeine aktiverat — TV:n hålls vaken och blockerar automatiskt Ambient- och viloläge."</string>

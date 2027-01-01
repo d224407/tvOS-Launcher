@@ -40,7 +40,6 @@ import java.util.HashSet
  *   checkboxes, in-place hold-OK scene reordering, and bottom hint bar.
  */
 class SettingsActivity : androidx.activity.ComponentActivity() {
-
     internal var screen: SettingsUi? = null
     internal var sideList: LinearLayout? = null
     internal var scroller: ScrollView? = null
@@ -330,7 +329,6 @@ class SettingsActivity : androidx.activity.ComponentActivity() {
     }
 
     companion object {
-
         @Volatile var sIsForeground = false
 
         val ROOT = "root"

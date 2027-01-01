@@ -39,7 +39,6 @@
     <string name="text_apps_825c0a" formatted="false">"ऐप्स"</string>
     <string name="text_apps_ebb18e" formatted="false">"ऐप्स"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Nuvio इस्तेमाल करने वाले ऐप्स"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"प्रत्येक रिमोट बटन के लिए सिंगल (1x), डबल (2x) और ट्रिपल टैप (3x) क्रियाएं सेट करें — जैसे कंट्रोल पैनल, हाल के ऐप्स स्विचर, या कोई भी इंस्टॉल किया गया ऐप खोलना।"</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"सिंगल (1x), डबल (2x) और ट्रिपल टैप (3x) क्रियाएं सेट करें"</string>
     <string name="text_audio" formatted="false">"ऑडियो"</string>
     <string name="text_automatic_from_internet" formatted="false">"स्वचालित (इंटरनेट से)"</string>
@@ -52,7 +51,6 @@
     <string name="text_center" formatted="false">"बीच में"</string>
     <string name="text_change_app_icon" formatted="false">"ऐप आइकन बदलें"</string>
     <string name="text_change_name_of_input" formatted="false">"इनपुट का नाम बदलें"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"होम स्क्रीन, तारीख, मौसम और सेटिंग्स की भाषा बदलता है।"</string>
     <string name="text_check_for_updates" formatted="false">"अपडेट की जांच करें"</string>
     <string name="text_check_now" formatted="false">"अभी जांचें ›"</string>
     <string name="text_check_permissions" formatted="false">"अनुमतियां जांचें"</string>
@@ -266,7 +264,6 @@
     <string name="text_use_automatic_location" formatted="false">"स्वचालित स्थान का उपयोग करें"</string>
     <string name="text_use_custom_background" formatted="false">"कस्टम पृष्ठभूमि का उपयोग करें"</string>
     <string name="text_use_my_location" formatted="false">"मेरा स्थान उपयोग करें"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"होम स्क्रीन पर मौसम और स्थानीय समाचारों के लिए उपयोग किया जाता है।"</string>
     <string name="text_used_recent_apps" formatted="false">"% · हाल के ऐप्स"</string>
     <string name="text_version" formatted="false">"संस्करण"</string>
     <string name="text_version_info" formatted="false">"संस्करण जानकारी"</string>
@@ -944,7 +941,6 @@
     <string name="text_button_remapping">"बटन रीमैपिंग"</string>
     <string name="text_by_default_live_news_automatically_syncs">"डिफ़ॉल्ट रूप से, लाइव समाचार आपके चुने हुए लॉन्चर की भाषा के साथ स्वतः सिंक होता है। ऊपर कोई देश चुनने पर समाचार विजेट के लिए यही प्राथमिकता लागू होगी।"</string>
     <string name="text_by_default_most_watched_automatically_sy">"डिफ़ॉल्ट रूप से, सर्वाधिक देखे गए आपकी चुनी हुई UI भाषा के साथ स्वतः सिंक होते हैं। ऊपर कोई भी देश चुनने पर कस्टम बहु-देश मोड चालू हो जाता है।"</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w">"डिफ़ॉल्ट रूप से, प्रार्थना समय सेटअप के दौरान या मौसम सेटिंग्स में चुने गए मौसम स्थान के साथ सिंक होता है। प्रार्थना समय के लिए अलग स्थान सेट करने हेतु ऊपर कोई भी शहर खोजें या चुनें।"</string>
     <string name="text_caffeine_desc">"कैफ़ीन Android के निष्क्रिय मोड को रोकता है और Android TV के स्वचालित एम्बिएंट मोड को चालू होने से बचाता है, जिससे आपका टीवी जागता रहता है और स्लीप मोड में नहीं जाता।"</string>
     <string name="text_caffeine_disabled">"कैफ़ीन अक्षम किया गया।"</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and">"कैफ़ीन सक्षम — टीवी जागता रहेगा और स्वचालित एम्बिएंट / स्लीप मोड को रोकेगा।"</string>

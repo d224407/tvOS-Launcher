@@ -78,9 +78,7 @@ internal fun AdbWifi.saveConnectEndpoint(c: Context?, host: String?, port: Int) 
     ed!!.apply()
 }
 
-// =========================================================================
 // NSD (mDNS) DISCOVERY FOR WIRELESS DEBUGGING CONNECT & PAIRING PORTS
-// =========================================================================
 
 internal fun AdbWifi.discoverServiceSync(c: Context?, serviceType: String?, timeoutMs: Int): Endpoint? {
     if (c == null || Build.VERSION.SDK_INT < 23) return null

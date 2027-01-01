@@ -539,7 +539,6 @@ internal fun SettingsActivity.getSceneThumb(assetPath: String?, reqW: Int, reqH:
  * scenes directly.
  */
 internal fun SettingsActivity.sceneCheckRow(spec: Scenes.Spec, sceneIdx: Int, order: List<String?>?) {
-
     val r = PreviewItem(this, spec.title(this)!!, null, null)
     r.setTag("scene:" + spec.id!!)
     val tw = u(46f)

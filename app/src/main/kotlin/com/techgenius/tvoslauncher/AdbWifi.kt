@@ -98,9 +98,7 @@ object AdbWifi {
             return Build.VERSION.SDK_INT >= 30
         }
 
-    // =========================================================================
     // ALWAYS-ON-TOP ADB WIFI AUTO-PAIR OVERLAY (mDNS PORT + SCREEN CODE READER)
-    // =========================================================================
 
     @Volatile internal var sOverlaySession: OverlaySession? = null
     @Volatile internal var sOverlayStartedAtMs = 0L
@@ -116,9 +114,7 @@ object AdbWifi {
 
     class Endpoint(val host: String?, val port: Int)
 
-    // =========================================================================
     // TLS 1.3 CONTEXT & SELF-SIGNED X.509v3 CERTIFICATE (PURE JAVA DER)
-    // =========================================================================
 
     @Synchronized
     @Throws(Exception::class)
@@ -173,8 +169,6 @@ object AdbWifi {
         }
     }
 
-    // =========================================================================
     // BORINGSSL-EXACT SPAKE2 ON ED25519 + HKDF-SHA256 + AES-128-GCM
-    // =========================================================================
 
 }

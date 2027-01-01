@@ -212,12 +212,6 @@ internal fun SettingsActivity.pageLanguage() {
             },
         )
     }
-    infoNote(
-        I18n.resourceString(
-            this@pageLanguage,
-            R.string.text_changes_the_words_on_the_home_screen_dat,
-        )
-    )
 }
 
 internal fun SettingsActivity.collectHiddenResolved(

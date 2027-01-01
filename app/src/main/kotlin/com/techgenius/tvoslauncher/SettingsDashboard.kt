@@ -205,12 +205,6 @@ internal fun SettingsActivity.subMenuPrayerLocation() {
             },
         )
     }
-    infoNote(
-        I18n.resourceString(
-            this@subMenuPrayerLocation,
-            R.string.text_by_default_prayer_times_syncs_with_the_w,
-        )
-    )
 }
 
 internal fun SettingsActivity.promptPrayerCitySearchDialog() {

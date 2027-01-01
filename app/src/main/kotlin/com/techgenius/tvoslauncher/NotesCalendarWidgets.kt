@@ -66,9 +66,7 @@ object NotesCalendarWidgets {
         return Math.max(1, Math.round(v * Ui.unit(c)))
     }
 
-    // =========================================================================
     // SHARED NOTES DATA MODEL
-    // =========================================================================
 
     class NoteItem(text: String?, var done: Boolean) {
         var text: String? = null
@@ -78,9 +76,7 @@ object NotesCalendarWidgets {
         }
     }
 
-    // =========================================================================
     // CALENDAR DATA MODEL (Android CalendarContract + iCal .ics + Local Events)
-    // =========================================================================
 
     class CalEvent {
         var id: String? = ""

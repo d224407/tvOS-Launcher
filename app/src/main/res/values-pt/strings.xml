@@ -103,7 +103,6 @@
     <string name="text_apps_settings" formatted="false">"Apps e definições"</string>
     <string name="text_apps_using_nuvio" formatted="false">"Apps que usam o Nuvio"</string>
     <string name="text_ask_who_is_watching_on_wake" formatted="false">"Perguntar quem está a ver ao acordar"</string>
-    <string name="text_assign_single_tap_1x_double_tap_2x_and_t" formatted="false">"Atribua ações de toque único (1x), duplo (2x) e triplo (3x) para cada botão do comando — como abrir o Painel de controlo, Aplicações recentes ou qualquer aplicação."</string>
     <string name="text_assign_single_tap_1x_double_tap_2x_tripl" formatted="false">"Atribuir ações de toque único (1x), duplo (2x) e triplo (3x)"</string>
     <string name="text_audio" formatted="false">"Áudio"</string>
     <string name="text_audio_track_222" formatted="false">"Faixa de áudio (222)"</string>
@@ -147,7 +146,6 @@
     <string name="text_button_remapping" formatted="false">"REMAPEAMENTO DE BOTÕES"</string>
     <string name="text_by_default_live_news_automatically_syncs" formatted="false">"Por omissão, as notícias em direto sincronizam com o idioma do launcher"</string>
     <string name="text_by_default_most_watched_automatically_sy" formatted="false">"Por omissão, os mais vistos sincronizam automaticamente com o idioma selecionado"</string>
-    <string name="text_by_default_prayer_times_syncs_with_the_w" formatted="false">"Por omissão, as horas de oração sincronizam com a localização de meteorologia"</string>
     <string name="text_caffeine_desc" formatted="false">"A cafeína nega o modo inativo do Android e impede o modo ambiente automático do Android TV"</string>
     <string name="text_caffeine_disabled" formatted="false">"Cafeína desativada."</string>
     <string name="text_caffeine_enabled_tv_will_stay_awake_and" formatted="false">"Cafeína ativada — a TV fica acordada e bloqueia o modo ambiente automático"</string>
@@ -161,7 +159,6 @@
     <string name="text_change_emoji" formatted="false">"Mudar emoji"</string>
     <string name="text_change_model" formatted="false">"Mudar modelo…"</string>
     <string name="text_change_name_of_input" formatted="false">"Alterar nome da entrada"</string>
-    <string name="text_changes_the_words_on_the_home_screen_dat" formatted="false">"Altera o idioma do ecrã inicial, data, clima e definições."</string>
     <string name="text_channel_down" formatted="false">"Canal anterior"</string>
     <string name="text_channel_up" formatted="false">"Canal seguinte"</string>
     <string name="text_channels" formatted="false">"Canais"</string>
@@ -1038,7 +1035,6 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_use_my_location" formatted="false">"Usar a minha localização"</string>
     <string name="text_use_presentation" formatted="false">"Usar apresentação"</string>
     <string name="text_used_clean" formatted="false">"% used  ·  Clean"</string>
-    <string name="text_used_for_the_weather_on_the_home_screen" formatted="false">"Usado para o clima no ecrã inicial e notícias locais."</string>
     <string name="text_used_recent_apps" formatted="false">"% · Aplicações recentes"</string>
     <string name="text_uses_local_adb_to_grant_permissions_and" formatted="false">"Usa ADB local para conceder permissões e mantém ADB aberto"</string>
     <string name="text_version" formatted="false">"Versão"</string>
