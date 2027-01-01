@@ -16,6 +16,25 @@ import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
+import com.techgenius.tvoslauncher.adb.AdbWifi
+import com.techgenius.tvoslauncher.adb.dismissPairingOverlayIfReturned
+import com.techgenius.tvoslauncher.scene.Scenes
+import com.techgenius.tvoslauncher.scene.setClock24h
+import com.techgenius.tvoslauncher.setup.SetupButton
+import com.techgenius.tvoslauncher.setup.buttonMapperSetup
+import com.techgenius.tvoslauncher.setup.chev
+import com.techgenius.tvoslauncher.setup.defaultHomeSetup
+import com.techgenius.tvoslauncher.setup.finish_
+import com.techgenius.tvoslauncher.setup.hello
+import com.techgenius.tvoslauncher.setup.homeAndPermissions
+import com.techgenius.tvoslauncher.setup.look
+import com.techgenius.tvoslauncher.setup.presentation
+import com.techgenius.tvoslauncher.setup.profile
+import com.techgenius.tvoslauncher.setup.show
+import com.techgenius.tvoslauncher.setup.u
+import com.techgenius.tvoslauncher.setup.weather
+import com.techgenius.tvoslauncher.ui.Clicks
+import com.techgenius.tvoslauncher.ui.I18n
 import java.util.ArrayList
 
 /**

@@ -31,10 +31,14 @@ import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
-import com.techgenius.tvoslauncher.I18n
+import com.techgenius.tvoslauncher.MainActivity
 import com.techgenius.tvoslauncher.R
-import com.techgenius.tvoslauncher.Ui
+import com.techgenius.tvoslauncher.home.match
+import com.techgenius.tvoslauncher.home.reload
+import com.techgenius.tvoslauncher.home.text
 import com.techgenius.tvoslauncher.present.Model.Slide
+import com.techgenius.tvoslauncher.ui.I18n
+import com.techgenius.tvoslauncher.ui.Ui
 import java.io.ByteArrayInputStream
 import java.net.HttpURLConnection
 import java.net.URL

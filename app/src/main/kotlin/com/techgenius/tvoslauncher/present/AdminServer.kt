@@ -2,8 +2,8 @@ package com.techgenius.tvoslauncher.present
 
 import android.content.Context
 import android.util.Log
-import com.techgenius.tvoslauncher.I18n
 import com.techgenius.tvoslauncher.R
+import com.techgenius.tvoslauncher.ui.I18n
 import java.io.BufferedInputStream
 import java.io.ByteArrayOutputStream
 import java.io.File

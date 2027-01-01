@@ -17,6 +17,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Split large Kotlin files by topic.
 - Removed some explanatory notes from Settings.
 - Raised the minimum Android version to 7.0 (API 24), required by Compose.
+- Grouped the sources into packages by feature.
 
 ### Fixed
 

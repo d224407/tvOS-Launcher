@@ -4,8 +4,8 @@ import android.content.Context
 import android.content.Intent
 import android.content.SharedPreferences
 import android.util.Log
-import com.techgenius.tvoslauncher.I18n
 import com.techgenius.tvoslauncher.R
+import com.techgenius.tvoslauncher.ui.I18n
 
 /**
  * Presentation feature entry point (replaces AppGraph.kt). Owns the repository, pairing and the

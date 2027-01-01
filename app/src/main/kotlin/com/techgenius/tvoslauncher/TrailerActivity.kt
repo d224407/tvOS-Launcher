@@ -16,6 +16,7 @@ import android.widget.MediaController
 import android.widget.ProgressBar
 import android.widget.TextView
 import android.widget.VideoView
+import com.techgenius.tvoslauncher.ui.I18n
 
 /**
  * Full-screen trailer player for Now in Cinemas: plays a downloaded trailer file, or streams the

@@ -2,8 +2,8 @@ package com.techgenius.tvoslauncher.present
 
 import android.content.Context
 import android.content.res.Configuration
-import com.techgenius.tvoslauncher.I18n
 import com.techgenius.tvoslauncher.R
+import com.techgenius.tvoslauncher.ui.I18n
 import java.util.ArrayList
 import java.util.Collections
 import java.util.HashSet

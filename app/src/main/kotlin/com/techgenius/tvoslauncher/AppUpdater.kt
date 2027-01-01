@@ -16,6 +16,11 @@ import android.os.Looper
 import android.provider.Settings
 import android.widget.TextView
 import android.widget.Toast
+import com.techgenius.tvoslauncher.ui.I18n
+import com.techgenius.tvoslauncher.update.cleanupUpdatesFolderOnStartup
+import com.techgenius.tvoslauncher.update.launchSystemInstallerIntent
+import com.techgenius.tvoslauncher.update.statusNameForCode
+import com.techgenius.tvoslauncher.update.updateManualDialogStatus
 import java.io.BufferedReader
 import java.io.File
 import java.io.FileInputStream

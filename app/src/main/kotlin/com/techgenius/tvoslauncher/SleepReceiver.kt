@@ -5,6 +5,8 @@ import android.app.PendingIntent
 import android.content.BroadcastReceiver
 import android.content.Context
 import android.content.Intent
+import com.techgenius.tvoslauncher.controlpanel.ControlPanelOverlay
+import com.techgenius.tvoslauncher.controlpanel.showScreenOff
 
 /**
  * Sleep support for Control Center: Power Off and the Sleep Timer turn the TV screen off through

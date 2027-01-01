@@ -14,7 +14,31 @@ import android.provider.Settings
 import android.view.KeyEvent
 import android.view.accessibility.AccessibilityEvent
 import android.view.accessibility.AccessibilityNodeInfo
+import com.techgenius.tvoslauncher.adb.LocalAdb
+import com.techgenius.tvoslauncher.adb.checkAndRepairPermissionsIfNeeded
+import com.techgenius.tvoslauncher.adb.ensureKeepAliveWatchdog
+import com.techgenius.tvoslauncher.adb.getAdbMode
+import com.techgenius.tvoslauncher.adb.hasDumpPermission
+import com.techgenius.tvoslauncher.adb.hasVolumeLongPressPermission
+import com.techgenius.tvoslauncher.adb.hasWriteSecureSettings
+import com.techgenius.tvoslauncher.adb.onAccessibilityServiceConnected
+import com.techgenius.tvoslauncher.adb.scheduleKeepAliveRepair
+import com.techgenius.tvoslauncher.adb.shouldAutoRepairAccessibility
+import com.techgenius.tvoslauncher.adb.watchVolumeKeys
+import com.techgenius.tvoslauncher.controlpanel.ControlPanelOverlay
+import com.techgenius.tvoslauncher.home.AllAppsOverlay
+import com.techgenius.tvoslauncher.home.RecentAppsOverlay
+import com.techgenius.tvoslauncher.home.syncCaffeineWindowFlag
 import com.techgenius.tvoslauncher.present.BootReceiver
+import com.techgenius.tvoslauncher.profile.PinLock
+import com.techgenius.tvoslauncher.service.ButtonMapper
+import com.techgenius.tvoslauncher.service.onSystemVolumeKeyLongPress
+import com.techgenius.tvoslauncher.service.onVolumeKeyState
+import com.techgenius.tvoslauncher.service.setKeyFilteringEnabled
+import com.techgenius.tvoslauncher.service.stepVolume
+import com.techgenius.tvoslauncher.service.syncVolumeHoldFix
+import com.techgenius.tvoslauncher.settings.Perms
+import com.techgenius.tvoslauncher.ui.Ui
 import java.util.ArrayList
 
 /**
