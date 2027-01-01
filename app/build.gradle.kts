@@ -1,14 +1,13 @@
-import org.jetbrains.kotlin.gradle.dsl.JvmTarget
-
 plugins {
     alias(libs.plugins.android.application)
-    alias(libs.plugins.kotlin.android)
     alias(libs.plugins.kotlin.compose)
 }
 
 android {
     namespace = "com.techgenius.tvoslauncher"
-    compileSdk = 35
+    compileSdk {
+        version = release(37) { minorApiLevel = 2 }
+    }
 
     defaultConfig {
         applicationId = "com.techgenius.tvoslauncher"
@@ -33,23 +32,18 @@ android {
             keyAlias = providers.environmentVariable("RELEASE_KEY_ALIAS").getOrElse("tvos-release")
             keyPassword = providers.environmentVariable("RELEASE_KEY_PASS").orNull ?: storePassword
         }
-        buildTypes["release"].signingConfig = signingConfigs["externalRelease"]
+        buildTypes.getByName("release").signingConfig =
+            signingConfigs.getByName("externalRelease")
     }
 
     // Reuse a local test key so debug builds can update each other.
     if (rootProject.file("debug.keystore").isFile) {
-        signingConfigs["debug"].apply {
+        signingConfigs.getByName("debug").apply {
             storeFile = rootProject.file("debug.keystore")
             storePassword = "android"
             keyAlias = "debug"
             keyPassword = "android"
         }
-    }
-}
-
-kotlin {
-    compilerOptions {
-        jvmTarget.set(JvmTarget.JVM_17)
     }
 }
 
