@@ -115,7 +115,7 @@ class NotificationsPanel(
             I18n.resourceString(host, R.string.settings_notif_hidden_apps)
         )
         val gearGlass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     dp(14f).toFloat(),
                     0x22FFFFFF,
                     if (blurryBg) host.glassSource
@@ -174,7 +174,7 @@ class NotificationsPanel(
         clearAllBtn.setClickable(true)
         clearAllBtn.setPadding(dp(13f), dp(6f), dp(13f), dp(6f))
         val clearGlass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     dp(15f).toFloat(),
                     0x22FFFFFF,
                     if (blurryBg) host.glassSource
@@ -385,7 +385,7 @@ class NotificationsPanel(
         card.setClipToPadding(false)
         card.setPadding(dp(18f), dp(18f), dp(18f), dp(18f))
         val glass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     dp(22f).toFloat(),
                     0x24FFFFFF,
                     if (blurryBg) host!!.glassSource
@@ -450,7 +450,7 @@ class NotificationsPanel(
         btn.setClickable(true)
         btn.setPadding(dp(16f), dp(9f), dp(16f), dp(9f))
         val btnGlass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     dp(18f).toFloat(),
                     0x2FFFFFFF,
                     if (blurryBg) host.glassSource
@@ -506,7 +506,7 @@ class NotificationsPanel(
         card.setGravity(Gravity.CENTER_VERTICAL)
         card.setPadding(dp(18f), dp(18f), dp(18f), dp(18f))
         val glass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     dp(22f).toFloat(),
                     0x1EFFFFFF,
                     if (blurryBg) host!!.glassSource
@@ -578,7 +578,7 @@ class NotificationsPanel(
         card.setClipToPadding(false)
 
         val glass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     dp(20f).toFloat(),
                     0x24FFFFFF,
                     if (blurryBg) host!!.glassSource

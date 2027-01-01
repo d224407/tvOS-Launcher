@@ -87,7 +87,7 @@ internal object HomeSheets {
         val layer = scene.sheetLayer
         val card = host.surface(content)
         card.background =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     host.unit * 24,
                     0xC3181A22.toInt(),
                     host.glassSource,

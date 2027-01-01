@@ -118,7 +118,7 @@ object AllAppsOverlay {
         )
 
         val glassBackdrop =
-            MainActivity.LiquidGlass.Backdrop {
+            LiquidGlass.Backdrop {
                 if ((blurryMode && act.glassSource != null)) act.glassSource.get() else null
             }
 
@@ -228,7 +228,7 @@ object AllAppsOverlay {
         }
 
         val overlayBackdrop =
-            MainActivity.LiquidGlass.Backdrop {
+            LiquidGlass.Backdrop {
                 if (!blurryMode) return@Backdrop null
                 if (liveBlurHolder[0] != null && !liveBlurHolder[0]!!.isRecycled()) {
                     return@Backdrop liveBlurHolder[0]
@@ -402,7 +402,7 @@ object AllAppsOverlay {
         screenH: Int,
         u: Float,
         blurryMode: Boolean,
-        glassBackdrop: MainActivity.LiquidGlass.Backdrop?,
+        glassBackdrop: LiquidGlass.Backdrop?,
         outCells: MutableList<View?>?,
     ): LinearLayout {
 
@@ -426,11 +426,11 @@ object AllAppsOverlay {
 
         val cardBg =
             if (blurryMode)
-                MainActivity.LiquidGlass(cardRad, 0x26FFFFFF, glassBackdrop, screenW, screenH, u)
+                LiquidGlass(cardRad, 0x26FFFFFF, glassBackdrop, screenW, screenH, u)
                     .adaptive()
                     .darker(0x52)
             else
-                MainActivity.LiquidGlass(cardRad, 0x16FFFFFF, { null }, screenW, screenH, u)
+                LiquidGlass(cardRad, 0x16FFFFFF, { null }, screenW, screenH, u)
                     .adaptive()
                     .darker(0x3E)
         cardBg.lens = dp(u, 7f).toFloat()

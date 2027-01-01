@@ -1028,7 +1028,7 @@ class WatchPopup(private val home: SceneHome?, private val cloud: WatchCloud?) {
         val pad = dp(3f)
         bar.setPadding(pad, pad, pad, pad)
         val glass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                 dp(16f).toFloat(),
                 0x6614161C,
                 host.glassSource,
@@ -1263,7 +1263,7 @@ class WatchPopup(private val home: SceneHome?, private val cloud: WatchCloud?) {
         box.setPadding(dp(12f), dp(10f), dp(14f), dp(10f))
         val r = dp(15f).toFloat()
         val glass =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                 r,
                 0x5C1E141C,
                 host!!.glassSource,

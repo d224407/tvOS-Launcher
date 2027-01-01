@@ -34,7 +34,7 @@ class SearchOverlayActivity : androidx.activity.ComponentActivity() {
     var screenH: Int = 0
     var unit: Float = 0.toFloat()
     var backdropBlur: Bitmap? = null
-    var glassSource: MainActivity.LiquidGlass.Backdrop? = null
+    var glassSource: LiquidGlass.Backdrop? = null
     var apps: MutableMap<String?, MainActivity.AppEntry?>? =
         LinkedHashMap<String?, MainActivity.AppEntry?>()
     var inputs: List<Inputs.Input?> = ArrayList<Inputs.Input?>()
@@ -93,7 +93,7 @@ class SearchOverlayActivity : androidx.activity.ComponentActivity() {
         }
 
         glassSource =
-            MainActivity.LiquidGlass.Backdrop {
+            LiquidGlass.Backdrop {
                 if ((backdropBlur != null && !backdropBlur!!.isRecycled())) backdropBlur else null
             }
 
@@ -277,7 +277,7 @@ class SearchOverlayActivity : androidx.activity.ComponentActivity() {
             return unit
         }
 
-        public override fun glassSource(): MainActivity.LiquidGlass.Backdrop? {
+        public override fun glassSource(): LiquidGlass.Backdrop? {
             return glassSource
         }
 

@@ -32,33 +32,33 @@ class PowerService : AccessibilityService() {
 
     // Volume hold repeat state (handles both LocalAdb getevent and Android 9 IR projector
     // repeat/pulses)
-    private var audioManager: AudioManager? = null
-    @Volatile private var volDir = 0
-    @Volatile private var volDownTime = 0L
-    @Volatile private var lastKeyActiveTime = 0L
-    @Volatile private var lastDownTime = 0L
-    @Volatile private var lastDownDir = 0
-    @Volatile private var lastPulseDuration = 999L
-    @Volatile private var lastStepTime = 0L
-    @Volatile private var mode3LastReleaseMs = 0L
-    @Volatile private var cachedInputBinder: android.os.IBinder? = null
-    @Volatile private var volWatchActive = false
-    @Volatile private var volLongPressRegistered = false
-    private var volLongPressProxy: Any? = null
-    private var volWatchThread: Thread? = null
-    @Volatile private var audioDumpWatchActive = false
-    private var audioDumpWatchThread: Thread? = null
-    private val volDumpWakeLock = java.lang.Object()
-    private var volumeChangedReceiver: android.content.BroadcastReceiver? = null
-    @Volatile private var volumeReceiverRegistered = false
-    @Volatile private var pendingBroadcastVolDir = 0
-    @Volatile private var pendingBroadcastVolMs = 0L
-    @Volatile private var serviceConnectedElapsedMs = 0L
-    @Volatile private var lastDpadEventUptimeMs = 0L
-    @Volatile private var foregroundIsGame = false
-    @Volatile private var keyFilterCurrentlyEnabled = true
+    internal var audioManager: AudioManager? = null
+    @Volatile internal var volDir = 0
+    @Volatile internal var volDownTime = 0L
+    @Volatile internal var lastKeyActiveTime = 0L
+    @Volatile internal var lastDownTime = 0L
+    @Volatile internal var lastDownDir = 0
+    @Volatile internal var lastPulseDuration = 999L
+    @Volatile internal var lastStepTime = 0L
+    @Volatile internal var mode3LastReleaseMs = 0L
+    @Volatile internal var cachedInputBinder: android.os.IBinder? = null
+    @Volatile internal var volWatchActive = false
+    @Volatile internal var volLongPressRegistered = false
+    internal var volLongPressProxy: Any? = null
+    internal var volWatchThread: Thread? = null
+    @Volatile internal var audioDumpWatchActive = false
+    internal var audioDumpWatchThread: Thread? = null
+    internal val volDumpWakeLock = java.lang.Object()
+    internal var volumeChangedReceiver: android.content.BroadcastReceiver? = null
+    @Volatile internal var volumeReceiverRegistered = false
+    @Volatile internal var pendingBroadcastVolDir = 0
+    @Volatile internal var pendingBroadcastVolMs = 0L
+    @Volatile internal var serviceConnectedElapsedMs = 0L
+    @Volatile internal var lastDpadEventUptimeMs = 0L
+    @Volatile internal var foregroundIsGame = false
+    @Volatile internal var keyFilterCurrentlyEnabled = true
 
-    private val volRepeatRunnable =
+    internal val volRepeatRunnable =
         object : Runnable {
             public override fun run() {
                 val d = volDir
@@ -88,174 +88,6 @@ class PowerService : AccessibilityService() {
                 }
             }
         }
-
-    private fun setKeyFilteringEnabled(enable: Boolean) {
-        if (keyFilterCurrentlyEnabled == enable) return
-        try {
-            val info = getServiceInfo()
-            if (info != null) {
-                if (enable) {
-                    info.flags =
-                        info.flags or
-                            (AccessibilityServiceInfo.FLAG_REQUEST_FILTER_KEY_EVENTS or
-                                AccessibilityServiceInfo.FLAG_RETRIEVE_INTERACTIVE_WINDOWS or
-                                AccessibilityServiceInfo.FLAG_REPORT_VIEW_IDS or
-                                AccessibilityServiceInfo.FLAG_INCLUDE_NOT_IMPORTANT_VIEWS)
-                } else {
-                    info.flags =
-                        info.flags and AccessibilityServiceInfo.FLAG_REQUEST_FILTER_KEY_EVENTS.inv()
-                }
-                setServiceInfo(info)
-                keyFilterCurrentlyEnabled = enable
-            }
-        } catch (ignored: Throwable) {}
-    }
-
-    private fun stepVolume(dir: Int) {
-        if (dir == 0) return
-        if (audioManager == null) {
-            audioManager = getSystemService(Context.AUDIO_SERVICE) as AudioManager?
-        }
-        if (audioManager == null) return
-        lastStepTime = SystemClock.uptimeMillis()
-        val adjust = if (dir > 0) AudioManager.ADJUST_RAISE else AudioManager.ADJUST_LOWER
-        try {
-            var before = -1
-            if (Build.VERSION.SDK_INT <= 28) {
-                try {
-                    before = audioManager!!.getStreamVolume(AudioManager.STREAM_MUSIC)
-                } catch (ignored: Throwable) {}
-            }
-            audioManager!!.adjustSuggestedStreamVolume(
-                adjust,
-                AudioManager.USE_DEFAULT_STREAM_TYPE,
-                AudioManager.FLAG_SHOW_UI,
-            )
-            if (Build.VERSION.SDK_INT <= 28) {
-                val after = audioManager!!.getStreamVolume(AudioManager.STREAM_MUSIC)
-                if (before >= 0 && after == before) {
-                    audioManager!!.adjustStreamVolume(
-                        AudioManager.STREAM_MUSIC,
-                        adjust,
-                        AudioManager.FLAG_SHOW_UI,
-                    )
-                }
-            }
-        } catch (t: Throwable) {
-            try {
-                audioManager!!.adjustStreamVolume(
-                    AudioManager.STREAM_MUSIC,
-                    adjust,
-                    AudioManager.FLAG_SHOW_UI,
-                )
-            } catch (ignored: Throwable) {}
-        }
-    }
-
-    private fun onVolumeKeyState(dir: Int, down: Boolean, isRepeat: Boolean) {
-        if (!ButtonMapper.isVolumeHoldFixEnabled(this)) {
-            volDir = 0
-            handler.removeCallbacks(volRepeatRunnable)
-            return
-        }
-        val mode = ButtonMapper.getVolumeHoldFixMode(this)
-        if (mode == ButtonMapper.VOLUME_FIX_MODE_3) {
-            // Mode 3 (Onn TV Box): Zero-overshoot release speed for both ADB and Secure modes
-            if (isRepeat) {
-                return
-            }
-            if (!down) {
-                volDir = 0
-                mode3LastReleaseMs = SystemClock.uptimeMillis()
-                handler.removeCallbacks(volRepeatRunnable)
-                return
-            }
-            val now = SystemClock.uptimeMillis()
-            if (now - mode3LastReleaseMs < 180L) {
-                return
-            }
-            if (volDir == dir) {
-                return
-            }
-            handler.removeCallbacks(volRepeatRunnable)
-            volDir = dir
-            volDownTime = now
-            lastKeyActiveTime = now
-            handler.postDelayed(volRepeatRunnable, 270L)
-            return
-        }
-        if (mode == ButtonMapper.VOLUME_FIX_MODE_1) {
-            // Mode 1 (Standard - Default): Original v2.0.5 timing & behavior (320ms initial delay,
-            // no pulse-burst/repeat injection)
-            if (isRepeat) {
-                return
-            }
-            if (!down) {
-                handler.removeCallbacks(volRepeatRunnable)
-                if (dir == 0 || volDir == dir) {
-                    volDir = 0
-                }
-                return
-            }
-            if (volDir == dir) {
-                return
-            }
-            handler.removeCallbacks(volRepeatRunnable)
-            volDir = dir
-            val now = SystemClock.uptimeMillis()
-            volDownTime = now
-            lastKeyActiveTime = now
-            handler.postDelayed(volRepeatRunnable, 320L)
-            return
-        }
-
-        // Mode 2 (HY320 / Projector): 280ms initial delay + IR repeat & pulse-burst handling
-        val now = SystemClock.uptimeMillis()
-        if (down) {
-            lastKeyActiveTime = now
-            if (volDir != dir) {
-                volDownTime = now
-            }
-            if (isRepeat) {
-                if (now - lastStepTime >= 70L) {
-                    stepVolume(dir)
-                }
-                volDir = dir
-                handler.removeCallbacks(volRepeatRunnable)
-                handler.postDelayed(volRepeatRunnable, VOL_REPEAT_INTERVAL_MS)
-                return
-            }
-            // Magcubic HY320 rapid DOWN/UP pulse burst when holding volume button:
-            // if the previous press was a short IR pulse (<110ms) and a new DOWN in the same
-            // direction arrives within 240ms
-            if (lastDownDir == dir && lastPulseDuration < 110L && (now - lastDownTime) < 240L) {
-                lastDownTime = now
-                if (now - lastStepTime >= 70L) {
-                    stepVolume(dir)
-                }
-                volDir = dir
-                handler.removeCallbacks(volRepeatRunnable)
-                handler.postDelayed(volRepeatRunnable, VOL_REPEAT_INTERVAL_MS)
-                return
-            }
-            lastDownDir = dir
-            lastDownTime = now
-            if (volDir != dir) {
-                volDir = dir
-                volDownTime = now
-                handler.removeCallbacks(volRepeatRunnable)
-                handler.postDelayed(volRepeatRunnable, VOL_REPEAT_INITIAL_MS)
-            }
-        } else {
-            if (volDownTime > 0L) {
-                lastPulseDuration = Math.max(0L, now - volDownTime)
-            }
-            if (dir == 0 || volDir == dir) {
-                volDir = 0
-                handler.removeCallbacks(volRepeatRunnable)
-            }
-        }
-    }
 
     protected override fun onServiceConnected() {
         instance = this
@@ -319,7 +151,7 @@ class PowerService : AccessibilityService() {
     }
 
     @Synchronized
-    private fun registerVolumeChangedReceiver() {
+    internal fun registerVolumeChangedReceiver() {
         if (volumeReceiverRegistered) return
         try {
             if (volumeChangedReceiver == null) {
@@ -380,7 +212,7 @@ class PowerService : AccessibilityService() {
     }
 
     @Synchronized
-    private fun unregisterVolumeChangedReceiver() {
+    internal fun unregisterVolumeChangedReceiver() {
         if (!volumeReceiverRegistered) return
         volumeReceiverRegistered = false
         pendingBroadcastVolDir = 0
@@ -392,103 +224,8 @@ class PowerService : AccessibilityService() {
         } catch (ignored: Throwable) {}
     }
 
-    private fun ensureHiddenApiPolicyForBinderDump() {
-        if (LocalAdb.hasWriteSecureSettings(this)) {
-            try {
-                val cr = getContentResolver()
-                Settings.Global.putInt(cr, "hidden_api_policy", 1)
-                Settings.Global.putInt(cr, "hidden_api_policy_p_apps", 1)
-                Settings.Global.putInt(cr, "hidden_api_policy_pre_p_apps", 1)
-            } catch (ignored: Throwable) {}
-        }
-    }
-
-    fun syncVolumeHoldFix() {
-        volDir = 0
-        handler.removeCallbacks(volRepeatRunnable)
-        if (ButtonMapper.isVolumeHoldFixEnabled(this)) {
-            val mode = ButtonMapper.getVolumeHoldFixMode(this)
-            val persistentAdbMode = LocalAdb.getAdbMode(this) == LocalAdb.ADB_MODE_PERSISTENT
-            ensureHiddenApiPolicyForBinderDump()
-            registerVolumeChangedReceiver()
-            // On Android 8/9 (API <= 28), MediaSessionManager.setOnVolumeKeyLongPressListener
-            // buffers
-            // ACTION_DOWN in MediaSessionService until ACTION_UP when
-            // FLAG_REQUEST_FILTER_KEY_EVENTS is set,
-            // which blocks AudioService/VOLUME_CHANGED_ACTION during hold on Xiaomi MiTV-AXS00 &
-            // Philips TVs.
-            // Only register it on API >= 29 OR when DUMP + getevent are both unavailable.
-            val avoidLongPressApi =
-                (Build.VERSION.SDK_INT <= 28 &&
-                    (LocalAdb.hasDumpPermission(this) || persistentAdbMode))
-            if (avoidLongPressApi) {
-                unregisterVolumeLongPressListener()
-            } else {
-                registerVolumeLongPressListener()
-            }
-            // Only connect to Local ADB in the background when Persistent ADB Mode is selected
-            if (
-                persistentAdbMode &&
-                    (!LocalAdb.hasDumpPermission(this) ||
-                        !LocalAdb.hasVolumeLongPressPermission(this))
-            ) {
-                LocalAdb.grantVolumeLongPressPermissionIfNeeded(
-                    this,
-                    {
-                        if (instance === this && ButtonMapper.isVolumeHoldFixEnabled(this)) {
-                            ensureHiddenApiPolicyForBinderDump()
-                            val avoidLp =
-                                (Build.VERSION.SDK_INT <= 28 &&
-                                    ((LocalAdb.hasDumpPermission(this) ||
-                                        LocalAdb.getAdbMode(this) == LocalAdb.ADB_MODE_PERSISTENT)))
-                            if (avoidLp) {
-                                unregisterVolumeLongPressListener()
-                            } else {
-                                registerVolumeLongPressListener()
-                            }
-                            startAudioDumpVolumeWatcher()
-                            if (
-                                (ButtonMapper.getVolumeHoldFixMode(this) ==
-                                    ButtonMapper.VOLUME_FIX_MODE_2 &&
-                                    LocalAdb.hasDumpPermission(this))
-                            ) {
-                                stopVolumeWatcher()
-                            }
-                        }
-                    },
-                )
-            }
-            if (mode == ButtonMapper.VOLUME_FIX_MODE_2) {
-                // Mode 2 (HY320 / Projector): AudioService binder dump watcher for both Secure &
-                // Persistent modes
-                startAudioDumpVolumeWatcher()
-                if (persistentAdbMode && !LocalAdb.hasDumpPermission(this)) {
-                    startVolumeWatcher()
-                } else {
-                    stopVolumeWatcher()
-                }
-            } else {
-                // Mode 1 (Standard - Default) & Mode 3 (Onn): LocalAdb getevent only in Persistent
-                // ADB Mode;
-                // AudioService + VOLUME_CHANGED_ACTION + InputReader dump in Secure / ADB WiFi
-                // Mode.
-                if (persistentAdbMode) {
-                    startVolumeWatcher()
-                } else {
-                    stopVolumeWatcher()
-                }
-                startAudioDumpVolumeWatcher()
-            }
-        } else {
-            unregisterVolumeLongPressListener()
-            unregisterVolumeChangedReceiver()
-            stopVolumeWatcher()
-            stopAudioDumpVolumeWatcher()
-        }
-    }
-
     @Synchronized
-    private fun registerVolumeLongPressListener(): Boolean {
+    internal fun registerVolumeLongPressListener(): Boolean {
         if (volLongPressRegistered) return true
         if (!LocalAdb.hasVolumeLongPressPermission(this)) return false
         try {
@@ -555,7 +292,7 @@ class PowerService : AccessibilityService() {
     }
 
     @Synchronized
-    private fun unregisterVolumeLongPressListener() {
+    internal fun unregisterVolumeLongPressListener() {
         volDir = 0
         handler.removeCallbacks(volRepeatRunnable)
         if (!volLongPressRegistered) return
@@ -582,47 +319,8 @@ class PowerService : AccessibilityService() {
         } catch (ignored: Throwable) {}
     }
 
-    private fun onSystemVolumeKeyLongPress(event: KeyEvent?) {
-        if (event == null || !ButtonMapper.isVolumeHoldFixEnabled(this)) {
-            volDir = 0
-            handler.removeCallbacks(volRepeatRunnable)
-            return
-        }
-        val code = event.getKeyCode()
-        if (ButtonMapper.isKeyCustomMapped(this, code)) {
-            return
-        }
-        val dir =
-            if ((code == KeyEvent.KEYCODE_VOLUME_UP)) 1
-            else (if (code == KeyEvent.KEYCODE_VOLUME_DOWN) -1 else 0)
-        if (dir == 0) return
-        val action = event.getAction()
-        val mode = ButtonMapper.getVolumeHoldFixMode(this)
-        if (action == KeyEvent.ACTION_DOWN) {
-            if (
-                (mode == ButtonMapper.VOLUME_FIX_MODE_3 &&
-                    SystemClock.uptimeMillis() - mode3LastReleaseMs < 180L)
-            ) {
-                return
-            }
-            volDownTime = SystemClock.uptimeMillis()
-            if (volDir != dir) {
-                volDir = dir
-                stepVolume(dir)
-                handler.removeCallbacks(volRepeatRunnable)
-                handler.postDelayed(volRepeatRunnable, VOL_REPEAT_INTERVAL_MS)
-            }
-        } else if (action == KeyEvent.ACTION_UP) {
-            volDir = 0
-            if (mode == ButtonMapper.VOLUME_FIX_MODE_3) {
-                mode3LastReleaseMs = SystemClock.uptimeMillis()
-            }
-            handler.removeCallbacks(volRepeatRunnable)
-        }
-    }
-
     @Synchronized
-    private fun startVolumeWatcher() {
+    internal fun startVolumeWatcher() {
         if (volWatchActive && volWatchThread != null && volWatchThread!!.isAlive()) {
             return
         }
@@ -665,7 +363,7 @@ class PowerService : AccessibilityService() {
     }
 
     @Synchronized
-    private fun stopVolumeWatcher() {
+    internal fun stopVolumeWatcher() {
         volWatchActive = false
         volDir = 0
         handler.removeCallbacks(volRepeatRunnable)
@@ -676,7 +374,7 @@ class PowerService : AccessibilityService() {
     }
 
     @Synchronized
-    private fun startAudioDumpVolumeWatcher() {
+    internal fun startAudioDumpVolumeWatcher() {
         if (
             audioDumpWatchActive && audioDumpWatchThread != null && audioDumpWatchThread!!.isAlive()
         ) {
@@ -1116,7 +814,7 @@ class PowerService : AccessibilityService() {
     }
 
     @Synchronized
-    private fun stopAudioDumpVolumeWatcher() {
+    internal fun stopAudioDumpVolumeWatcher() {
         audioDumpWatchActive = false
         volDir = 0
         handler.removeCallbacks(volRepeatRunnable)
@@ -1381,18 +1079,18 @@ class PowerService : AccessibilityService() {
     companion object {
         var instance: PowerService? = null
 
-        private val queue = ArrayList<String?>()
-        private var onDone: Runnable? = null
-        private var current: String? = null
-        private var clickedStop: Boolean = false
-        private var clickedOk: Boolean = false
-        private val handler = Handler(Looper.getMainLooper())
-        private val timeout = Runnable({ advance() })
-        private val DUMP_WRITER_EXEC = Ui.newIdlePool(1, 15L, "vol-dump-writer")
+        internal val queue = ArrayList<String?>()
+        internal var onDone: Runnable? = null
+        internal var current: String? = null
+        internal var clickedStop: Boolean = false
+        internal var clickedOk: Boolean = false
+        internal val handler = Handler(Looper.getMainLooper())
+        internal val timeout = Runnable({ advance() })
+        internal val DUMP_WRITER_EXEC = Ui.newIdlePool(1, 15L, "vol-dump-writer")
         @Volatile var lastForegroundAppPackage: String? = ""
         @Volatile var lastExternalForegroundPackage: String? = ""
-        private val VOL_REPEAT_INITIAL_MS = 280L
-        private val VOL_REPEAT_INTERVAL_MS = 85L
+        internal val VOL_REPEAT_INITIAL_MS = 280L
+        internal val VOL_REPEAT_INTERVAL_MS = 85L
 
         fun isTransientOverlayOrIme(pkg: String?): Boolean {
             if (pkg == null || pkg.isEmpty()) return true
@@ -1506,7 +1204,7 @@ class PowerService : AccessibilityService() {
             }
         }
 
-        private fun isGameOrEmulatorPackage(c: Context?, pkg: String?): Boolean {
+        internal fun isGameOrEmulatorPackage(c: Context?, pkg: String?): Boolean {
             if (c == null || pkg == null || pkg.isEmpty()) return false
             if (pkg == c.getPackageName()) return false
             val lower = pkg.toLowerCase(java.util.Locale.US)
@@ -1555,8 +1253,8 @@ class PowerService : AccessibilityService() {
         }
 
         // Caffeine Mode (denies Android TV idle / sleep / automatic ambient mode)
-        private var caffeineWakeLock: android.os.PowerManager.WakeLock? = null
-        private val caffeineHeartbeat =
+        internal var caffeineWakeLock: android.os.PowerManager.WakeLock? = null
+        internal val caffeineHeartbeat =
             object : Runnable {
                 public override fun run() {
                     val ctx = if (instance != null) instance else MainActivity.activeInstance
@@ -1602,7 +1300,7 @@ class PowerService : AccessibilityService() {
         }
 
         @Synchronized
-        private fun ensureCaffeineWakeLock(appCtx: Context?, acquire: Boolean) {
+        internal fun ensureCaffeineWakeLock(appCtx: Context?, acquire: Boolean) {
             try {
                 if (acquire) {
                     if (caffeineWakeLock == null) {
@@ -1637,7 +1335,7 @@ class PowerService : AccessibilityService() {
          * report "KeyDowns: 0 keys currently down" -1 if inputBinder is unavailable or dump could
          * not be parsed
          */
-        private fun checkHardwareKeyDownState(inputBinder: android.os.IBinder?): Int {
+        internal fun checkHardwareKeyDownState(inputBinder: android.os.IBinder?): Int {
             if (inputBinder == null) return -1
             var pipe: Array<android.os.ParcelFileDescriptor?>? = null
             try {
@@ -1706,7 +1404,7 @@ class PowerService : AccessibilityService() {
          *   post-release cooldown so releasing the button stops volume steps immediately with 0
          *   extra taps.
          */
-        private fun isExternalVolumeEventLine(line: String?, myPkg: String?): Boolean {
+        internal fun isExternalVolumeEventLine(line: String?, myPkg: String?): Boolean {
             if (line == null || line.isEmpty()) return false
             if (myPkg != null && !myPkg.isEmpty() && line.contains(myPkg)) return false
             val isAdjustCall =
@@ -1727,7 +1425,7 @@ class PowerService : AccessibilityService() {
                 line.contains("from system"))
         }
 
-        private fun parseVolumeEventDirection(line: String?): Int {
+        internal fun parseVolumeEventDirection(line: String?): Int {
             if (line == null) return 0
             if (
                 (line.contains("dir:ADJUST_RAISE") ||
@@ -1780,7 +1478,7 @@ class PowerService : AccessibilityService() {
             next(c)
         }
 
-        private fun next(c: Context?) {
+        internal fun next(c: Context?) {
             handler.removeCallbacks(timeout)
             if (queue.isEmpty() || instance == null) {
                 current = null
@@ -1816,11 +1514,11 @@ class PowerService : AccessibilityService() {
             }
         }
 
-        private fun advance() {
+        internal fun advance() {
             if (instance != null) next(instance)
         }
 
-        private fun findButton(
+        internal fun findButton(
             n: AccessibilityNodeInfo?,
             vararg needles: String?,
         ): AccessibilityNodeInfo? {
@@ -1849,8 +1547,8 @@ class PowerService : AccessibilityService() {
             return null
         }
 
-        private val P_SIX_DIGITS = java.util.regex.Pattern.compile("^\\d{6}$")
-        private val P_IPV4_PORT =
+        internal val P_SIX_DIGITS = java.util.regex.Pattern.compile("^\\d{6}$")
+        internal val P_IPV4_PORT =
             java.util.regex.Pattern.compile("\\b((?:\\d{1,3}\\.){3}\\d{1,3}):(\\d{4,5})\\b")
 
         /**
@@ -1940,7 +1638,7 @@ class PowerService : AccessibilityService() {
             return out
         }
 
-        private fun walkPairingNodes(
+        internal fun walkPairingNodes(
             n: AccessibilityNodeInfo?,
             out: PairingScreenScan?,
             fallbackCode: Array<String?>?,

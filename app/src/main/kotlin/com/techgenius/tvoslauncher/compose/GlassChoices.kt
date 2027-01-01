@@ -321,7 +321,7 @@ internal object GlassMenus {
         anchor?.getLocationInWindow(location)
         val center = anchor == null || anchor.width > host.screenW / 2
         card.background =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     21f * host.unit,
                     0xCC161922.toInt(),
                     host.glassSource,

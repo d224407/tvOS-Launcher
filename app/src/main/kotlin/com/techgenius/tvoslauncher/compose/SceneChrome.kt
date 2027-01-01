@@ -24,7 +24,7 @@ internal class SceneShortcut(scene: SceneHome, private val glyph: String, descri
     init {
         val host = scene.host
         background =
-            MainActivity.LiquidGlass(
+            LiquidGlass(
                     21f * host.unit,
                     0x6614161C,
                     host.glassSource,

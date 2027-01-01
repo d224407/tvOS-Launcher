@@ -367,7 +367,7 @@ object PinLock {
         val ownsBackdrop = booleanArrayOf(false)
         val blurredBackdrop = captureBlurredBackdrop(hostCtx, act, screenW, screenH, ownsBackdrop)
         val glassBackdrop =
-            MainActivity.LiquidGlass.Backdrop {
+            LiquidGlass.Backdrop {
                 if ((blurredBackdrop != null && !blurredBackdrop.isRecycled())) blurredBackdrop
                 else null
             }
@@ -552,7 +552,7 @@ object PinLock {
         card.setPadding(dp(u, 22f), dp(u, 22f), dp(u, 22f), dp(u, 20f))
         card.setElevation(dp(u, 28f).toFloat())
         val cardBg =
-            MainActivity.LiquidGlass(cardRad, 0x26FFFFFF, glassBackdrop, screenW, screenH, u)
+            LiquidGlass(cardRad, 0x26FFFFFF, glassBackdrop, screenW, screenH, u)
                 .adaptive()
                 .darker(0x52)
         cardBg.lens = dp(u, 8f).toFloat()
