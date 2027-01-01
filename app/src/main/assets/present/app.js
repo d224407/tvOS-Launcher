@@ -61,7 +61,7 @@ function applyStaticText() {
     else if ("i18n" in el.dataset) el.textContent = T(orig.text);
     Object.entries(orig.attrs).forEach(([a, v]) => el.setAttribute(a, T(v)));
   });
-  if (document.querySelector("title")) document.title = T("Presentation · tvOS Launcher");
+  if (document.querySelector("title")) document.title = T("Presentation · TV Home");
 }
 
 /** Switches language and redraws whatever is on screen. */
@@ -145,7 +145,7 @@ async function loadInfo() {
   try {
     const info = await api("/api/info", { auth: false });
     if (info.lang) setLang(info.lang);  // follow the TV's in-app language
-    if (info.device) $("deviceName").textContent = `${info.device}${info.versionName ? " · tvOS Launcher " + info.versionName : ""}`;
+    if (info.device) $("deviceName").textContent = `${info.device}${info.versionName ? " · TV Home " + info.versionName : ""}`;
   } catch (_) { /* shown when calls fail */ }
 }
 

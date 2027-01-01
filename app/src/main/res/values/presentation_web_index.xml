@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <string-array name="presentation_web_keys" translatable="false">
-        <item>"Presentation · tvOS Launcher"</item>
+        <item>"Presentation · TV Home"</item>
         <item>"Pair with your TV"</item>
         <item>"Enter the 6-digit code shown on the TV."</item>
         <item>"Pairing code"</item>

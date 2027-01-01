@@ -1,6 +1,6 @@
-# tvOS Launcher
+# TV Home
 
-A home screen for Android TV and Google TV styled after Apple tvOS.
+A home screen for Android TV and Google TV styled after Apple tvOS. A modified version of tvOS Launcher.
 
 ## Features
 

@@ -8,7 +8,7 @@
     <string name="cinema_trailer">Trailer</string>
     <string name="cinema_trailer_error">Não foi possível reproduzir o trailer.</string>
     <string name="text_12_hour" formatted="false">"12 horas"</string>
-    <string name="text_1_set_tvos_launcher_as_default_via_local" formatted="false">"1. Definir tvOS Launcher como predefinido via ADB local"</string>
+    <string name="text_1_set_tvos_launcher_as_default_via_local" formatted="false">"1. Definir TV Home como predefinido via ADB local"</string>
     <string name="text_24_hour" formatted="false">"24 horas"</string>
     <string name="text_2_disable_system_launchers_google_tv_and" formatted="false">"2. Desativar launchers de sistema (Google TV / Android TV / OEM)"</string>
     <string name="text_3_days" formatted="false">"3 dias"</string>
@@ -167,7 +167,7 @@
     <string name="text_check_permissions" formatted="false">"Verificar permissões"</string>
     <string name="text_checked_items_are_currently_disabled_dis" formatted="false">"Os itens marcados estão DESATIVADOS. Desativar o launcher de sistema original"</string>
     <string name="text_checking" formatted="false">"A verificar…"</string>
-    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Procura novas versões nos GitHub Releases (techgenius1/tvOS-Launcher)"</string>
+    <string name="text_checks_github_releases_techgenius1_tvos" formatted="false">"Procura novas versões nos GitHub Releases (d224407/tvOS-Launcher)"</string>
     <string name="text_choose_a_background" formatted="false">"Escolha um fundo"</string>
     <string name="text_choose_a_city" formatted="false">"Escolher uma cidade…"</string>
     <string name="text_choose_a_photo_or_ambient_colour_theme_b" formatted="false">"Escolha uma foto ou um tema de cor atrás das suas aplicações."</string>
@@ -188,7 +188,7 @@
     <string name="text_choose_tv_model_6fead7" formatted="false">"Escolher modelo de TV…"</string>
     <string name="text_choose_tv_model_eb4b40" formatted="false">"Escolher modelo de TV"</string>
     <string name="text_choose_tv_model_fcb2e7" formatted="false">"Escolher modelo de TV…"</string>
-    <string name="text_choose_tvos_launcher_when_asked" formatted="false">"Escolhe tvOS Launcher quando perguntado"</string>
+    <string name="text_choose_tvos_launcher_when_asked" formatted="false">"Escolhe TV Home quando perguntado"</string>
     <string name="text_choose_wallpaper_folder_to_shuffle" formatted="false">"Escolher pasta de papéis de parede para rotação"</string>
     <string name="text_choose_which_scenes_take_turns_behind_th" formatted="false">"Escolha as cenas que se alternam atrás do relógio de vidro."</string>
     <string name="text_choose_your_scenes" formatted="false">"Escolha as suas cenas"</string>
@@ -322,7 +322,7 @@ Verifica a depuração"</string>
     <string name="text_didn_t_catch_that_press_the_mic_to_try_a" formatted="false">"Não percebi — prime o microfone para tentar de novo"</string>
     <string name="text_disable_all" formatted="false">"Desativar tudo ›"</string>
     <string name="text_disable_all_stock_launchers" formatted="false">"Desativar todos os launchers originais"</string>
-    <string name="text_disable_all_stock_launchers_set_tvos_lau" formatted="false">"Desativar todos os launchers originais e definir tvOS Launcher como início"</string>
+    <string name="text_disable_all_stock_launchers_set_tvos_lau" formatted="false">"Desativar todos os launchers originais e definir TV Home como início"</string>
     <string name="text_disable_anyway" formatted="false">"Desativar mesmo assim"</string>
     <string name="text_disable" formatted="false">"Desativar"</string>
     <string name="text_disable_selected" formatted="false">"Desativar selecionadas"</string>
@@ -406,7 +406,7 @@ Verifica a depuração"</string>
     <string name="text_filter_system_apps_f2c530" formatted="false">"Filtrar apps de sistema"</string>
     <string name="text_filter_tv_models" formatted="false">"Filtrar modelos de TV"</string>
     <string name="text_finish_setting_up" formatted="false">"Concluir configuração"</string>
-    <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Corrigir botão Home (abrir tvOS Launcher)"</string>
+    <string name="text_fix_home_button_launch_tvos_launcher" formatted="false">"Corrigir botão Home (abrir TV Home)"</string>
     <string name="text_folder_shuffle" formatted="false">"Aleatório da pasta"</string>
     <string name="text_football_fav_teams" formatted="false">"Equipas favoritas"</string>
     <string name="text_football_loading" formatted="false">"A carregar jogos…"</string>
@@ -462,7 +462,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_home_button_fix_enabled_5232e5" formatted="false">"Correção do botão Home ativada."</string>
     <string name="text_home_button_fix_enabled_d7a9be" formatted="false">"Correção do botão Home ativada!"</string>
     <string name="text_home_button_fix_enabled_please_also_enab" formatted="false">"Correção do botão Home ativada — ativa também o serviço de Acessibilidade acima para a tecla Home poder ser intercetada."</string>
-    <string name="text_home_button_fix_enabled_pressing_home_wi" formatted="false">"Correção do botão Home ativada — ao premir Home abre o tvOS Launcher."</string>
+    <string name="text_home_button_fix_enabled_pressing_home_wi" formatted="false">"Correção do botão Home ativada — ao premir Home abre o TV Home."</string>
     <string name="text_home_permissions" formatted="false">"INÍCIO E PERMISSÕES"</string>
     <string name="text_home_screen" formatted="false">"Ecrã inicial"</string>
     <string name="text_home_screen_search_shortcut" formatted="false">"Atalho de pesquisa no ecrã inicial"</string>
@@ -505,7 +505,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_last_channel" formatted="false">"Último canal"</string>
     <string name="text_launch_automatically_on_system_boot" formatted="false">"Arrancar automaticamente no boot do sistema"</string>
     <string name="text_left" formatted="false">"Esquerda"</string>
-    <string name="text_let_s_set_up_tvos_launcher" formatted="false">"Vamos configurar o tvOS Launcher."</string>
+    <string name="text_let_s_set_up_tvos_launcher" formatted="false">"Vamos configurar o TV Home."</string>
     <string name="text_link_nuvio_forks_like_nuvio_native_legac" formatted="false">"Associe versões do Nuvio (como o Nuvio Native Legacy) que entram com a mesma conta Nuvio. O ícone delas na dock mostrará o Continuar a ver do Nuvio, e a Pesquisa abrirá os títulos nelas."</string>
     <string name="text_listening" formatted="false">"A ouvir…"</string>
     <string name="text_live_cricket_scores" formatted="false">"Resultados de Críquete ao Vivo"</string>
@@ -530,9 +530,9 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_looks_like" formatted="false">"Parece "</string>
     <string name="text_m" formatted="false">"m"</string>
     <string name="text_make_home_screen" formatted="false">"Definir como ecrã inicial"</string>
-    <string name="text_make_tvos_launcher_default_home" formatted="false">"Tornar o tvOS Launcher o início predefinido"</string>
-    <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"Tornar o tvOS Launcher o ecrã inicial"</string>
-    <string name="text_make_tvos_launcher_your_home_screen" formatted="false">"Tornar o tvOS Launcher o teu ecrã inicial?"</string>
+    <string name="text_make_tvos_launcher_default_home" formatted="false">"Tornar o TV Home o início predefinido"</string>
+    <string name="text_make_tvos_launcher_the_home_screen" formatted="false">"Tornar o TV Home o ecrã inicial"</string>
+    <string name="text_make_tvos_launcher_your_home_screen" formatted="false">"Tornar o TV Home o teu ecrã inicial?"</string>
     <string name="text_manage_system_apps_in_tv_settings" formatted="false">"Gerir apps de sistema nas definições da TV…"</string>
     <string name="text_manual_debloat_all_system_apps_22aced" formatted="false">"Limpeza manual (todas as apps de sistema)"</string>
     <string name="text_manual_debloat_all_system_apps_99b35c" formatted="false">"Limpeza manual (todas as apps de sistema)…"</string>
@@ -635,7 +635,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_on_default" formatted="false">"Ativo (predefinição)"</string>
     <string name="status_on" formatted="false">"Ligado"</string>
     <string name="text_on_google_tv_if_you_disable_setupwraith" formatted="false">"Na Google TV, se desativares o setupwraith, garante que o teu Wi-Fi"</string>
-    <string name="text_on_pressing_home_launches_tvos_launcher" formatted="false">"Ativo — Ao premir Home abre o tvOS Launcher"</string>
+    <string name="text_on_pressing_home_launches_tvos_launcher" formatted="false">"Ativo — Ao premir Home abre o TV Home"</string>
     <string name="text_on_tcl_and_philips_android_11_12_tvs_the" formatted="false">"Em TVs TCL e Philips Android 11/12, o firmware OEM força frequentemente o launcher"</string>
     <string name="text_on_tcl_philips_and_google_tvs_oem_firmwa" formatted="false">"Em TVs TCL, Philips e Google, o firmware OEM força frequentemente o launcher original"</string>
     <string name="text_on_the_lock_screen_only_clock_date_and_g" formatted="false">"No ecrã de bloqueio só se mostram relógio, data e saudação"</string>
@@ -693,7 +693,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_play" formatted="false">"Reproduzir"</string>
     <string name="text_play_pause" formatted="false">"Reproduzir / Pausa"</string>
     <string name="text_playing" formatted="false">"A reproduzir"</string>
-    <string name="text_please_allow_install_unknown_apps_for_tv" formatted="false">"Permite 'Instalar apps desconhecidas' para o tvOS Launcher."</string>
+    <string name="text_please_allow_install_unknown_apps_for_tv" formatted="false">"Permite 'Instalar apps desconhecidas' para o TV Home."</string>
     <string name="text_please_download_cleanyourtv_first_it_wil" formatted="false">"Transfere primeiro o CleanYourTV. Vai transferir a versão mais recente"</string>
     <string name="text_please_enable_usb_debugging_network_debu" formatted="false">"Ativa a depuração USB / depuração de rede nas opções de programador"</string>
     <string name="text_popular_cities" formatted="false">"CIDADES POPULARES"</string>
@@ -935,7 +935,7 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_start_with_the_tv" formatted="false">"Arrancar com a TV"</string>
     <string name="text_startup_keep_alive" formatted="false">"ARRANQUE E MANTER ATIVO"</string>
     <string name="text_step_1_complete_default_home_launcher_se" formatted="false">"Passo 1 concluído: launcher predefinido definido via ADB!"</string>
-    <string name="text_step_1_set_tvos_launcher_as_default_via" formatted="false">"Passo 1: Definir tvOS Launcher como predefinido via ADB local"</string>
+    <string name="text_step_1_set_tvos_launcher_as_default_via" formatted="false">"Passo 1: Definir TV Home como predefinido via ADB local"</string>
     <string name="text_step_2_disable_system_launchers_google_t" formatted="false">"Passo 2: Desativar launchers de sistema (Google TV / Android TV / OEM)"</string>
     <string name="text_step_3_fix_home_button_via_accessibility" formatted="false">"Passo 3: Corrigir botão Home via Acessibilidade (Mapeador de Botões)"</string>
     <string name="text_step_4_open_android_system_home_settings" formatted="false">"Passo 4: Abrir definições de início do sistema Android"</string>
@@ -966,8 +966,8 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_teal" formatted="false">"Verde-azulado"</string>
     <string name="text_temperature" formatted="false">"Temperatura"</string>
     <string name="text_that_pin_doesn_t_match_the_one_on_the_tv" formatted="false">"Esse PIN não corresponde ao da TV."</string>
-    <string name="text_the_home_button_on_the_remote_will_open" formatted="false">"O botão Home do comando abrirá o tvOS Launcher."</string>
-    <string name="text_the_home_button_opens_tvos_launcher" formatted="false">"O botão Home abre o tvOS Launcher"</string>
+    <string name="text_the_home_button_on_the_remote_will_open" formatted="false">"O botão Home do comando abrirá o TV Home."</string>
+    <string name="text_the_home_button_opens_tvos_launcher" formatted="false">"O botão Home abre o TV Home"</string>
     <string name="text_this_resets_look_scenes_clock_and_langua" formatted="false">"Isto repõe a aparência, cenas, relógio e idioma para os valores predefinidos."</string>
     <string name="text_this_tv_does_not_have_a_built_in_accessi" formatted="false">"Esta TV não tem ecrã de definições de acessibilidade incluído"</string>
     <string name="text_this_tv_s_settings_have_no_switch_for_th" formatted="false">"As definições desta TV não têm interruptor para esta permissão."</string>
@@ -1005,12 +1005,12 @@ Se aparecer 'Permitir depuração USB', aceita"</string>
     <string name="text_tv_settings_32ce87" formatted="false">"Definições da TV"</string>
     <string name="text_tv_settings_95b137" formatted="false">"Definições da TV"</string>
     <string name="text_tv_speakers" formatted="false">"Altifalantes da TV"</string>
-    <string name="text_tvos_launcher_will_launch_immediately_on" formatted="false">"O tvOS Launcher arranca imediatamente no boot do sistema."</string>
-    <string name="text_tvos_launcher_works_best_as_the_home_scr" formatted="false">"O tvOS Launcher funciona melhor como ecrã inicial. Permite isto uma vez; o que esta TV não suportar é ignorado."</string>
+    <string name="text_tvos_launcher_will_launch_immediately_on" formatted="false">"O TV Home arranca imediatamente no boot do sistema."</string>
+    <string name="text_tvos_launcher_works_best_as_the_home_scr" formatted="false">"O TV Home funciona melhor como ecrã inicial. Permite isto uma vez; o que esta TV não suportar é ignorado."</string>
     <string name="text_unexpected_server_error" formatted="false">"Erro inesperado do servidor"</string>
     <string name="text_uninstall_3fd78c" formatted="false">"Desinstalar"</string>
     <string name="text_uninstall_f2f89e" formatted="false">"DESINSTALAR"</string>
-    <string name="text_uninstall_tvos_launcher" formatted="false">"Desinstalar tvOS Launcher"</string>
+    <string name="text_uninstall_tvos_launcher" formatted="false">"Desinstalar TV Home"</string>
     <string name="text_universal_shortcut_actions" formatted="false">"AÇÕES DE ATALHO UNIVERSAIS"</string>
     <string name="text_unsupported_playback_command" formatted="false">"Comando de reprodução não suportado"</string>
     <string name="text_up_and_down_to_browse_ok_to_change_back" formatted="false">"Cima e baixo para navegar, OK para alterar, Voltar para fechar"</string>
@@ -1128,7 +1128,7 @@ Queres eliminar os ficheiros?"</string>
     <string name="message_on_google_tv_sets_wi_fi_networks_saved_during_in" formatted="false">"Em Google TVs, as redes Wi-Fi guardadas durante a configuração inicial"</string>
     <string name="message_no_disabled_app_list_has_been_saved_by_cleanyour" formatted="false">"Nenhuma lista de apps desativadas foi guardada pelo CleanYourTV"</string>
     <string name="message_no_saved_disabled_app_backup_was_found_and_no_tv" formatted="false">"Nenhuma cópia de apps desativadas encontrada e nenhum modelo de TV"</string>
-    <string name="message_your_current_tvos_launcher_settings_have_been_sa" formatted="false">"As tuas definições atuais do tvOS Launcher foram guardadas em:\n\n%1$s"</string>
+    <string name="message_your_current_tvos_launcher_settings_have_been_sa" formatted="false">"As tuas definições atuais do TV Home foram guardadas em:\n\n%1$s"</string>
     <string name="message_persistent_adb_mode_keep_port_1_s_open" formatted="false">"Modo ADB persistente (manter porta %1$s aberta)"</string>
     <string name="message_connected_paired_port_1_s_open" formatted="false">"Ligado e emparelhado (porta %1$s aberta)"</string>
     <string name="message_port_1_s_open_ready_to_pair" formatted="false">"Porta %1$s aberta · Pronto a emparelhar"</string>
@@ -1258,7 +1258,7 @@ O manter ativo monitoriza e restaura o serviço de acessibilidade"</string>
     <string name="folder_no_image_files" formatted="false">"Sem ficheiros de imagem (%1$s) nesta pasta"</string>
     <string name="settings_restore_from_download" formatted="false">"Restaurar de Download/%1$s"</string>
     <string name="settings_restore_from_folder" formatted="false">"Restaurar desta pasta (%1$s)"</string>
-    <string name="uninstall_restore_permissions_explanation" formatted="false">"Antes de desinstalar o tvOS Launcher:
+    <string name="uninstall_restore_permissions_explanation" formatted="false">"Antes de desinstalar o TV Home:
 
 1. Reativa quaisquer apps desativadas"</string>
     <string name="cyt_restore_saved_confirmation" formatted="false">"Encontrados dados de apps desativadas (%1$s pacotes).
@@ -1323,7 +1323,7 @@ Queres analisar?"</string>
     <string name="profile_switch_to_manual_setup" formatted="false">"Mudar para configuração manual"</string>
     <string name="legacy_error_remove_from_dock_b27d77465c" formatted="false">"Remover do dock"</string>
     <string name="language_option_title" formatted="false">"Português (Portugal)"</string>
-    <string name="language_option_description" formatted="false">"Usar o tvOS Launcher em português (Portugal)"</string>
+    <string name="language_option_description" formatted="false">"Usar o TV Home em português (Portugal)"</string>
     <string name="search_available_on">"Em %1$s"</string>
 
     <!-- Added local feature & UI strings -->
@@ -1358,14 +1358,14 @@ Queres analisar?"</string>
     <string name="adb_wifi_hint_connect_port">"Porta de ligação (detetada automaticamente)"</string>
     <string name="adb_wifi_hint_ip">"Endereço IP (predefinição: 127.0.0.1)"</string>
     <string name="adb_wifi_hint_pair_port">"Porta de emparelhamento (manual)"</string>
-    <string name="adb_wifi_instructions">"Como funciona o emparelhamento automático ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. Ative as Opções de programador (Definições → Sistema → Acerca de → clique 7 vezes em Compilação do SO).\n2. Clique em “Iniciar sobreposição de emparelhamento →” abaixo (abre as Opções de programador com um assistente flutuante).\n3. ATIVE a Depuração sem fios → abra “Emparelhar dispositivo com código de emparelhamento”.\n4. Permaneça nesse ecrã! O tvOS Launcher deteta automaticamente a porta de emparelhamento, lê o código de 6 dígitos no ecrã e emparelha automaticamente."</string>
+    <string name="adb_wifi_instructions">"Como funciona o emparelhamento automático ADB WiFi (Chromecast Google TV Android 14 / Android 11+):\n1. Ative as Opções de programador (Definições → Sistema → Acerca de → clique 7 vezes em Compilação do SO).\n2. Clique em “Iniciar sobreposição de emparelhamento →” abaixo (abre as Opções de programador com um assistente flutuante).\n3. ATIVE a Depuração sem fios → abra “Emparelhar dispositivo com código de emparelhamento”.\n4. Permaneça nesse ecrã! O TV Home deteta automaticamente a porta de emparelhamento, lê o código de 6 dígitos no ecrã e emparelha automaticamente."</string>
     <string name="adb_wifi_invalid_pair_port">"Número de porta de emparelhamento inválido."</string>
     <string name="adb_wifi_keypad_prompt">"Introduza o código de 6 dígitos apresentado à direita (Voltar para ocultar o teclado):"</string>
     <string name="adb_wifi_listening">"🔍 A aguardar serviço de emparelhamento de Depuração sem fios…"</string>
     <string name="adb_wifi_overlay_failed">"Não foi possível mostrar a sobreposição. Ative a Acessibilidade ou Apresentar sobre outras aplicações."</string>
     <string name="adb_wifi_overlay_instr_a11y">"Abra Depuração sem fios → “Emparelhar dispositivo com código de emparelhamento”. A porta e o código serão lidos automaticamente."</string>
     <string name="adb_wifi_overlay_instr_keypad">"Abra Depuração sem fios → “Emparelhar dispositivo com código de emparelhamento”. A porta será preenchida e o teclado aparecerá."</string>
-    <string name="adb_wifi_overlay_perm_msg">"Como o Android TV fecha o código de emparelhamento da Depuração sem fios assim que sai das Definições, o tvOS Launcher precisa de flutuar sobre o ecrã de emparelhamento.\n\n• Ative o Serviço de acessibilidade do tvOS Launcher (Recomendado): lê automaticamente a porta de emparelhamento e o código de 6 dígitos sem escrever.\n• Ou permita “Apresentar sobre outras aplicações”: deteta a porta de emparelhamento via mDNS e mostra um teclado rápido sobre o código."</string>
+    <string name="adb_wifi_overlay_perm_msg">"Como o Android TV fecha o código de emparelhamento da Depuração sem fios assim que sai das Definições, o TV Home precisa de flutuar sobre o ecrã de emparelhamento.\n\n• Ative o Serviço de acessibilidade do TV Home (Recomendado): lê automaticamente a porta de emparelhamento e o código de 6 dígitos sem escrever.\n• Ou permita “Apresentar sobre outras aplicações”: deteta a porta de emparelhamento via mDNS e mostra um teclado rápido sobre o código."</string>
     <string name="adb_wifi_overlay_perm_title">"Sobreposição necessária para emparelhamento ADB WiFi"</string>
     <string name="adb_wifi_pair_failed_banner">"Falha no emparelhamento — mantenha “Emparelhar com código” aberto ou tente novamente."</string>
     <string name="adb_wifi_pair_failed_msg">"Não foi possível emparelhar com a Depuração sem fios (%1$s).\n\nUtilize “Iniciar sobreposição de emparelhamento →” para que o código permaneça aberto no ecrã durante o emparelhamento."</string>
@@ -1474,7 +1474,7 @@ Queres analisar?"</string>
     <string name="update_manual_btn_install">"Instalar manualmente"</string>
     <string name="update_manual_file_hint">"Se a TV bloquear instaladores na aplicação, abra o APK guardado acima com qualquer gestor de ficheiros."</string>
     <string name="update_manual_installer_failed">"Erro do instalador: %1$s"</string>
-    <string name="update_manual_perm_needed">"Ative \'Instalar aplicações desconhecidas\' para o tvOS Launcher e volte aqui para instalar."</string>
+    <string name="update_manual_perm_needed">"Ative \'Instalar aplicações desconhecidas\' para o TV Home e volte aqui para instalar."</string>
     <string name="update_manual_saved_apk">"O APK de atualização já foi transferido e está pronto a instalar:\n%1$s"</string>
     <string name="update_manual_title">"Instalação manual — v%1$s"</string>
 
@@ -1510,7 +1510,7 @@ Queres analisar?"</string>
     <string name="message_refreshing">"A atualizar"</string>
     <string name="message_removed">"Removido: %1$s"</string>
     <string name="message_sleep_off_in_minutes">"Desliga em %1$s min"</string>
-    <string name="message_update_available_details">"Está disponível uma nova versão do tvOS Launcher no GitHub.\nVersão atual: v%1$s  →  Nova versão: v%2$s\n\n%3$s"</string>
+    <string name="message_update_available_details">"Está disponível uma nova versão do TV Home no GitHub.\nVersão atual: v%1$s  →  Nova versão: v%2$s\n\n%3$s"</string>
     <string name="message_update_changelog">"Registo de alterações — v%1$s"</string>
     <string name="message_update_current">"Tem a versão mais recente (v%1$s)"</string>
     <string name="message_update_downloading">"A transferir atualização v%1$s…"</string>
@@ -1524,7 +1524,7 @@ Queres analisar?"</string>
     <string name="news_age_minutes">"Há %1$s min"</string>
     <string name="news_age_now">"Agora mesmo"</string>
     <string name="news_age_yesterday">"Ontem"</string>
-    <string name="power_service_desc">"Permite que o tvOS Launcher da techgenius remapeie botões do comando, abra a sobreposição do Painel de controlo sobre qualquer aplicação, suspenda a TV (Desligar, Temporizador de suspensão) e feche aplicações em segundo plano."</string>
+    <string name="power_service_desc">"Permite que o TV Home da techgenius remapeie botões do comando, abra a sobreposição do Painel de controlo sobre qualquer aplicação, suspenda a TV (Desligar, Temporizador de suspensão) e feche aplicações em segundo plano."</string>
     <string name="presentation_image_missing_media">"Falta multimédia no diapositivo de imagem"</string>
     <string name="presentation_video_missing_media">"Falta multimédia no diapositivo de vídeo"</string>
     <string name="presentation_web_5_seconds_less_bccb7d2e">"Menos 5 segundos"</string>
@@ -1609,7 +1609,7 @@ Queres analisar?"</string>
     <string name="presentation_web_playback_2db1db07">"Reprodução"</string>
     <string name="presentation_web_playlist_7af36c50">"Lista de reprodução"</string>
     <string name="presentation_web_plays_to_the_end_194589fa">"Reproduz até ao fim"</string>
-    <string name="presentation_web_presentation_tvos_launcher_c959811f">"Apresentação · tvOS Launcher"</string>
+    <string name="presentation_web_presentation_tvos_launcher_c959811f">"Apresentação · TV Home"</string>
     <string name="presentation_web_previous_slide_bfb54922">"Diapositivo anterior"</string>
     <string name="presentation_web_remove_slide_913ae394">"Remover diapositivo"</string>
     <string name="presentation_web_request_failed_status_d5f9abf9">"Pedido falhou ({status})"</string>

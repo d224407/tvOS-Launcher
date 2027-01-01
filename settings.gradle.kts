@@ -14,5 +14,5 @@ dependencyResolutionManagement {
     }
 }
 
-rootProject.name = "tvOS-Launcher"
+rootProject.name = "TvHome"
 include(":app")

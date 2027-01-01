@@ -4,13 +4,13 @@ plugins {
 }
 
 android {
-    namespace = "com.techgenius.tvoslauncher"
+    namespace = "app.tvhome"
     compileSdk {
         version = release(37) { minorApiLevel = 2 }
     }
 
     defaultConfig {
-        applicationId = "com.techgenius.tvoslauncher"
+        applicationId = "app.tvhome"
         minSdk = 24
         targetSdk = 34
         versionCode = providers.environmentVariable("VERSION_CODE").orNull?.toInt() ?: 19
