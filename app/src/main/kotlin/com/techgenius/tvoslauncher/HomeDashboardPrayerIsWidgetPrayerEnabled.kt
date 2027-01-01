@@ -84,7 +84,7 @@ internal fun HomeDashboard.getCountryDisplayName(code: String?): String? {
     for (row in RELEASES_COUNTRIES) {
         if (row!![0].equals(code, ignoreCase = true)) return row[1]
     }
-    return code.toUpperCase(Locale.US)
+    return code.uppercase(Locale.US)
 }
 
 internal fun HomeDashboard.isReleasesCountryAuto(c: Context?): Boolean {
@@ -114,12 +114,12 @@ internal fun HomeDashboard.isReleasesCountrySelected(c: Context?, code: String?)
         return code.equals(defaultCountryForUiLang(c), ignoreCase = true)
     }
     val raw = prefs(c!!).getStringSet(KEY_RELEASES_SET, emptySet<String?>())
-    return raw != null && raw.contains(code.toUpperCase(Locale.US))
+    return raw != null && raw.contains(code.uppercase(Locale.US))
 }
 
 internal fun HomeDashboard.toggleReleasesCountry(c: Context?, countryCode: String?) {
     if (countryCode == null || countryCode.trim({ it <= ' ' }).isEmpty()) return
-    val cc = countryCode.trim({ it <= ' ' }).toUpperCase(Locale.US)
+    val cc = countryCode.trim({ it <= ' ' }).uppercase(Locale.US)
     val sp = prefs(c!!)
     val next = HashSet<String?>()
     if (isReleasesCountryAuto(c)) {
@@ -597,7 +597,7 @@ internal fun HomeDashboard.getEffectiveNewsCountry(c: Context?): String {
     return prefs(c!!)
         .getString(KEY_NEWS_COUNTRY, "US")!!
         .trim({ it <= ' ' })
-        .toUpperCase(Locale.US)
+        .uppercase(Locale.US)
 }
 
 internal fun HomeDashboard.getNewsCountryDisplayName(code: String?): String? {
@@ -607,7 +607,7 @@ internal fun HomeDashboard.getNewsCountryDisplayName(code: String?): String? {
             return NEWS_COUNTRIES[i]!![1]
         }
     }
-    return code.toUpperCase(Locale.US)
+    return code.uppercase(Locale.US)
 }
 
 internal fun HomeDashboard.setNewsCountry(c: Context?, countryCode: String?) {
@@ -618,7 +618,7 @@ internal fun HomeDashboard.setNewsCountry(c: Context?, countryCode: String?) {
                 "auto".equals(countryCode.trim({ it <= ' ' }), ignoreCase = true))
         )
             "auto"
-        else countryCode.trim({ it <= ' ' }).toUpperCase(Locale.US)
+        else countryCode.trim({ it <= ' ' }).uppercase(Locale.US)
     prefs(c!!)
         .edit()!!
         .putString(KEY_NEWS_COUNTRY, `val`)!!

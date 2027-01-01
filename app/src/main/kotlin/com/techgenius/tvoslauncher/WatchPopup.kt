@@ -853,7 +853,7 @@ class WatchPopup(private val home: SceneHome?, private val cloud: WatchCloud?) {
         appName: String?,
     ): SceneHome.WatchCardData {
         val d = SceneHome.WatchCardData()
-        d.key = cloud!!.name()!!.toLowerCase(java.util.Locale.ROOT) + ":" + it.contentId
+        d.key = cloud!!.name()!!.lowercase(java.util.Locale.ROOT) + ":" + it.contentId
         d.pkg = pkg
         d.appName = appName
         d.title =

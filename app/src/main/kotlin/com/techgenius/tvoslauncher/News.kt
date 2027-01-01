@@ -135,7 +135,7 @@ object News {
     private fun slug(city: String, indianExpress: Boolean): String? {
         var s: String? =
             city
-                .toLowerCase(Locale.ROOT)
+                .lowercase(Locale.ROOT)
                 .trim({ it <= ' ' })
                 .replace(("[^a-z ]").toRegex(), "")
                 .replace(' ', '-')
@@ -216,7 +216,7 @@ object News {
                 if (round < l!!.size) {
                     any = true
                     val it = l.get(round)
-                    if (out.size < max && seen.add(it!!.title!!.toLowerCase(Locale.ROOT)))
+                    if (out.size < max && seen.add(it!!.title!!.lowercase(Locale.ROOT)))
                         out.add(it)
                 }
             }

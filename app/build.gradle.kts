@@ -11,7 +11,7 @@ android {
 
     defaultConfig {
         applicationId = "com.techgenius.tvoslauncher"
-        minSdk = 23
+        minSdk = 24
         targetSdk = 34
         versionCode = providers.environmentVariable("VERSION_CODE").orNull?.toInt() ?: 19
         versionName = providers.environmentVariable("VERSION_NAME").orNull ?: "2.5.0"

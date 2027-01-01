@@ -284,7 +284,7 @@ internal fun SettingsActivity.subMenuControlPanelInputs() {
         val origTitle =
             if (`in`!!.origLabel != null && !`in`.origLabel!!.isEmpty()) `in`.origLabel
             else `in`.label
-        section(origTitle!!.toUpperCase(I18n.locale(this)))
+        section(origTitle!!.uppercase(I18n.locale(this)))
         row(
             I18n.resourceString(this@subMenuControlPanelInputs, R.string.text_hide_input),
             {

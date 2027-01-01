@@ -204,7 +204,7 @@ object Perms {
             val pkg = ri.activityInfo!!.packageName
             val cls =
                 if (ri.activityInfo!!.name != null)
-                    ri.activityInfo!!.name!!.toLowerCase(java.util.Locale.US)
+                    ri.activityInfo!!.name!!.lowercase(java.util.Locale.US)
                 else ""
             return ("android" == pkg ||
                 cls.contains("fallbackhome") ||
@@ -235,12 +235,12 @@ object Perms {
     }
 
     private fun isOemLockedHomeTv(c: android.content.Context?): Boolean {
-        val brand = (if (Build.BRAND != null) Build.BRAND else "").toLowerCase(java.util.Locale.US)
+        val brand = (if (Build.BRAND != null) Build.BRAND else "").lowercase(java.util.Locale.US)
         val manuf =
-            (if (Build.MANUFACTURER != null) Build.MANUFACTURER else "").toLowerCase(
+            (if (Build.MANUFACTURER != null) Build.MANUFACTURER else "").lowercase(
                 java.util.Locale.US
             )
-        val model = (if (Build.MODEL != null) Build.MODEL else "").toLowerCase(java.util.Locale.US)
+        val model = (if (Build.MODEL != null) Build.MODEL else "").lowercase(java.util.Locale.US)
         if (
             (brand.contains("philips") ||
                 manuf.contains("philips") ||

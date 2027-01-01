@@ -176,8 +176,8 @@ internal fun SettingsActivity.subMenuNuvioApps() {
         val label = e.value
         val suggested =
             (nuvioLinks.contains(pkg) ||
-                pkg!!.toLowerCase(java.util.Locale.ROOT).contains("nuvio") ||
-                label!!.toLowerCase(java.util.Locale.ROOT).contains("nuvio"))
+                pkg!!.lowercase(java.util.Locale.ROOT).contains("nuvio") ||
+                label!!.lowercase(java.util.Locale.ROOT).contains("nuvio"))
         rows.add(arrayOf<String?>(pkg, label, if (suggested) "1" else "2"))
     }
     Collections.sort<Array<String?>?>(

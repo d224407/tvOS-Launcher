@@ -165,7 +165,7 @@ class NuvioCloud(c: Context?) : WatchCloud(c!!, PREFS) {
         val next = s.optLong("poll_interval_seconds", 0)
         if (next > 0) l.intervalMs = Math.max(2, next) * 1000L
 
-        val status = s.optString("status", "").toLowerCase()
+        val status = s.optString("status", "").lowercase()
         if ("approved" == status) {
             val ex = JSONObject().put("code", l.deviceCode).put("device_nonce", l.nonce)
             saveSession(JSONObject(post("/functions/v1/tv-logins-exchange", ex, null)))
@@ -597,7 +597,7 @@ class NuvioCloud(c: Context?) : WatchCloud(c!!, PREFS) {
 
         private fun normalizeType(type: String?): String {
             return if ("tv".equals(type!!, ignoreCase = true)) "series"
-            else type.toLowerCase(java.util.Locale.ROOT)
+            else type.lowercase(java.util.Locale.ROOT)
         }
 
         /** Watched-items pages read per refresh (900 each, like the Nuvio app's sync). */

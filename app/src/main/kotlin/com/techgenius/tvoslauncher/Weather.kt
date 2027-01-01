@@ -242,7 +242,7 @@ object Weather {
                 h.code = d.code
                 h.day = d.day
             } else {
-                h.label = hourFmt.format(Date(h.time)).replace(" ", "").toUpperCase(I18n.locale(c))
+                h.label = hourFmt.format(Date(h.time)).replace(" ", "").uppercase(I18n.locale(c))
             }
             d.hours.add(h)
         }

@@ -766,14 +766,14 @@ internal fun SettingsActivity.subMenuCytAllModels() {
     }
 
     val all = CleanYourTv.loadIndex(this)
-    val q = cytModelFilterQuery!!.trim({ it <= ' ' }).toLowerCase(java.util.Locale.US)
+    val q = cytModelFilterQuery!!.trim({ it <= ' ' }).lowercase(java.util.Locale.US)
     val filtered = ArrayList<CleanYourTv.ModelEntry?>()
     for (m in all) {
         if (
             (q.isEmpty() ||
-                m!!.slug!!.toLowerCase(java.util.Locale.US).contains(q) ||
-                m.title!!.toLowerCase(java.util.Locale.US).contains(q) ||
-                m.headerMeta!!.toLowerCase(java.util.Locale.US).contains(q))
+                m!!.slug!!.lowercase(java.util.Locale.US).contains(q) ||
+                m.title!!.lowercase(java.util.Locale.US).contains(q) ||
+                m.headerMeta!!.lowercase(java.util.Locale.US).contains(q))
         ) {
             filtered.add(m)
         }

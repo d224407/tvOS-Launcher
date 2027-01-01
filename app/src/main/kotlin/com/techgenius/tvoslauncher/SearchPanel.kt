@@ -626,7 +626,7 @@ class SearchPanel(val a: Activity?, val host: Host?) {
             val t = first(b)
             if (!t.isEmpty() && !closed) {
                 heard = true
-                setQuery(t.toLowerCase())
+                setQuery(t.lowercase())
             }
         }
 
@@ -634,7 +634,7 @@ class SearchPanel(val a: Activity?, val host: Host?) {
             val t = first(b)
             if (closed) return
             stopped()
-            if (!t.isEmpty()) setQuery(t.toLowerCase())
+            if (!t.isEmpty()) setQuery(t.lowercase())
         }
 
         public override fun onError(error: Int) {

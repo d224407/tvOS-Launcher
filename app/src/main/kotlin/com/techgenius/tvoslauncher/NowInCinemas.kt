@@ -320,7 +320,7 @@ object NowInCinemas {
 
     private fun normTitle(title: String?): String {
         if (title == null) return ""
-        val s = title.replace('\u0130', 'i').replace('\u0131', 'i').toLowerCase(Locale.ROOT)
+        val s = title.replace('\u0130', 'i').replace('\u0131', 'i').lowercase(Locale.ROOT)
         val sb = StringBuilder(s.length)
         for (k in 0 until s.length) {
             val ch = s.get(k)
@@ -361,7 +361,7 @@ object NowInCinemas {
             }
             val f = Film()
             f.source = SRC_ALLOCINE
-            f.id = site[0]!!.toLowerCase(Locale.US) + "-" + idm.group(1)
+            f.id = site[0]!!.lowercase(Locale.US) + "-" + idm.group(1)
             if (!seen.add(f.id)) {
                 i++
                 continue

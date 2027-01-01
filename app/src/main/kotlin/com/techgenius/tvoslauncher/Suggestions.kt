@@ -410,7 +410,7 @@ object Suggestions {
             for (src in sources) {
                 if (round < src!!.size && out.size < MAX_ITEMS) {
                     val it = src.get(round)
-                    if (seen.add(it!!.title!!.toLowerCase())) out.add(it)
+                    if (seen.add(it!!.title!!.lowercase())) out.add(it)
                 }
             }
             round++
@@ -512,7 +512,7 @@ object Suggestions {
         val perCountryLists = ArrayList<List<Item?>?>()
         for (rawCountry in effCountries) {
             if (rawCountry == null || rawCountry.trim({ it <= ' ' }).isEmpty()) continue
-            val cc = rawCountry.trim({ it <= ' ' }).toUpperCase(java.util.Locale.US)
+            val cc = rawCountry.trim({ it <= ' ' }).uppercase(java.util.Locale.US)
             // JustWatch GraphQL uses TR storefront for AZ if AZ is not a standalone storefront
             val queryCountries =
                 if ("AZ" == cc) arrayOf<String?>("AZ", "TR") else arrayOf<String?>(cc)
@@ -595,7 +595,7 @@ object Suggestions {
                     if (
                         it!!.title != null &&
                             !it.title!!.isEmpty() &&
-                            seen.add(it.title!!.toLowerCase(java.util.Locale.ROOT))
+                            seen.add(it.title!!.lowercase(java.util.Locale.ROOT))
                     ) {
                         out.add(it)
                     }

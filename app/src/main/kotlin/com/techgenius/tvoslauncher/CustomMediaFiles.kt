@@ -765,7 +765,7 @@ internal fun CustomMedia.showRestoreFolderBrowser(
                 if (f == null || f.getName().startsWith(".")) continue
                 if (f.isDirectory()) {
                     dirs.add(f)
-                } else if (f.isFile() && f.getName().toLowerCase(Locale.US).endsWith(".json")) {
+                } else if (f.isFile() && f.getName().lowercase(Locale.US).endsWith(".json")) {
                     jsons.add(f)
                 }
             }

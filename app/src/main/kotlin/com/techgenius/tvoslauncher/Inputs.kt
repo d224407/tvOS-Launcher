@@ -162,7 +162,7 @@ object Inputs {
      */
     private fun isVirtualChannelApp(pkg: String?): Boolean {
         if (pkg == null || pkg.isEmpty()) return false
-        val p = pkg.toLowerCase(java.util.Locale.ROOT)
+        val p = pkg.lowercase(java.util.Locale.ROOT)
         return (p.contains("google.android.videos") ||
             p.contains("google.android.youtube") ||
             p.contains("pluto") ||
@@ -335,7 +335,7 @@ object Inputs {
         val trimmed = if (s == null) "" else s.trim({ it <= ' ' })
         if (type == TvInputInfo.TYPE_TUNER) {
             if (trimmed.isEmpty()) return "TV"
-            val u = trimmed.toUpperCase(java.util.Locale.ROOT)
+            val u = trimmed.uppercase(java.util.Locale.ROOT)
             if (
                 u == "TV" || u.contains("LIVE TV") || u.contains("BUILT-IN") || u.contains("TUNER")
             ) {
@@ -370,7 +370,7 @@ object Inputs {
             TvInputInfo.TYPE_DISPLAY_PORT -> return "displayport"
             else -> {}
         }
-        val l = `in`.label!!.toUpperCase(java.util.Locale.ROOT)
+        val l = `in`.label!!.uppercase(java.util.Locale.ROOT)
         if (l.contains("USB") || l.contains("MEDIA")) return "usb"
         if (l.contains("HDMI")) return "hdmi"
         if (l.startsWith("AV") || l.contains("COMPOSITE")) return "av"

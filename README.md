@@ -15,7 +15,7 @@ A home screen for Android TV and Google TV styled after Apple tvOS.
 
 ## Requirements
 
-Android 6.0 (API 23) or later.
+Android 7.0 (API 24) or later.
 
 ## License
 

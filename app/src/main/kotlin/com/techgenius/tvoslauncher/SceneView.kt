@@ -1949,13 +1949,13 @@ class SceneView(c: Context?) : View(c) {
             val hr = java.util.Calendar.getInstance().get(java.util.Calendar.HOUR_OF_DAY)
             val greet: String?
             if (hr >= 5 && hr < 12) {
-                greet = I18n.resourceString(c, Scenes.R.string.text_good_morning)
+                greet = I18n.resourceString(c, R.string.text_good_morning)
             } else if (hr >= 12 && hr < 18) {
-                greet = I18n.resourceString(c, Scenes.R.string.text_good_afternoon)
+                greet = I18n.resourceString(c, R.string.text_good_afternoon)
             } else if (hr >= 18 && hr < 22) {
-                greet = I18n.resourceString(c, Scenes.R.string.text_good_evening)
+                greet = I18n.resourceString(c, R.string.text_good_evening)
             } else {
-                greet = I18n.resourceString(c, Scenes.R.string.text_good_night)
+                greet = I18n.resourceString(c, R.string.text_good_night)
             }
             try {
                 val cur = Profiles.current(c)

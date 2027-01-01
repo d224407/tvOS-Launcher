@@ -48,15 +48,15 @@ internal fun CleanYourTv.showBrowseAllModelsDialog(
     val currentSlug = getSelectedModelSlug(activity)
 
     val q =
-        if (initialQuery != null) initialQuery.trim({ it <= ' ' }).toLowerCase(Locale.US)
+        if (initialQuery != null) initialQuery.trim({ it <= ' ' }).lowercase(Locale.US)
         else ""
     val filtered = ArrayList<ModelEntry?>()
     for (m in all) {
         if (
             (q.isEmpty() ||
-                m!!.slug!!.toLowerCase(Locale.US).contains(q) ||
-                m.title!!.toLowerCase(Locale.US).contains(q) ||
-                m.headerMeta!!.toLowerCase(Locale.US).contains(q))
+                m!!.slug!!.lowercase(Locale.US).contains(q) ||
+                m.title!!.lowercase(Locale.US).contains(q) ||
+                m.headerMeta!!.lowercase(Locale.US).contains(q))
         ) {
             filtered.add(m)
         }

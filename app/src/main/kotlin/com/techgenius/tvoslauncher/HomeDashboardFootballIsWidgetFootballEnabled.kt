@@ -260,7 +260,7 @@ internal fun HomeDashboard.isTeamFav(teamName: String?, favs: Set<String?>?): Bo
 
 internal fun HomeDashboard.normalizeTeamName(s: String?): String {
     if (s == null) return ""
-    return s.toLowerCase(Locale.ROOT)
+    return s.lowercase(Locale.ROOT)
         .replace('ğ', 'g')
         .replace('ə', 'e')
         .replace('ı', 'i')

@@ -248,7 +248,7 @@ internal fun Scenes.openAssetStream(c: Context, assetPath: String?): InputStream
     try {
         return c.getAssets()!!.open(assetPath!!)
     } catch (e: java.io.IOException) {
-        if (assetPath!!.toLowerCase(Locale.US).endsWith(".jpg")) {
+        if (assetPath!!.lowercase(Locale.US).endsWith(".jpg")) {
             val webpPath = assetPath.substring(0, assetPath.length - 4) + ".webp"
             try {
                 return c.getAssets()!!.open(webpPath)
@@ -274,7 +274,7 @@ internal fun Scenes.loadAssetBitmap(c: Context?, assetPath: String?, reqW: Int, 
                     opts.inSampleSize *= 2
                 }
                 opts.inJustDecodeBounds = false
-                val lower = assetPath.toLowerCase(Locale.US)
+                val lower = assetPath.lowercase(Locale.US)
                 val isOpaqueBg =
                     (lower.endsWith(".jpg") ||
                         lower.endsWith(".jpeg") ||

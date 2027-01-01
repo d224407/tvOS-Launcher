@@ -16,9 +16,11 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 - Upgraded to AGP 9.5.3, Gradle 9.9.4, Kotlin 2.5.0, Compose BOM 2026.12.00 and compile SDK 37.2.
 - Split large Kotlin files by topic.
 - Removed some explanatory notes from Settings.
+- Raised the minimum Android version to 7.0 (API 24), required by Compose.
 
 ### Fixed
 
+- Build errors from deprecated case conversion calls and broken `R` references.
 - Build failure caused by `dispatchKeyEvent` not overriding the base method.
 
 ### Removed

@@ -106,8 +106,8 @@ fun showSettingsGearPopupOverlay(c: Context?) {
             svc,
             u,
             "sliders",
-            I18n.resourceString(svc, ControlPanelOverlay.R.string.text_home_settings_2f49b8),
-            I18n.resourceString(svc, ControlPanelOverlay.R.string.text_language_weather_scenes_apps_and_people),
+            I18n.resourceString(svc, R.string.text_home_settings_2f49b8),
+            I18n.resourceString(svc, R.string.text_language_weather_scenes_apps_and_people),
             {
                 closeSheet.run()
                 ControlPanelOverlay.startExternal(svc, Intent(svc, SettingsActivity::class.java))
@@ -121,8 +121,8 @@ fun showSettingsGearPopupOverlay(c: Context?) {
             svc,
             u,
             "gear",
-            I18n.resourceString(svc, ControlPanelOverlay.R.string.text_tv_settings_95b137),
-            I18n.resourceString(svc, ControlPanelOverlay.R.string.text_wi_fi_picture_sound_and_the_rest_of_the),
+            I18n.resourceString(svc, R.string.text_tv_settings_95b137),
+            I18n.resourceString(svc, R.string.text_wi_fi_picture_sound_and_the_rest_of_the),
             {
                 closeSheet.run()
                 ControlPanelOverlay.startExternal(svc, Intent(Settings.ACTION_SETTINGS))
@@ -143,15 +143,15 @@ fun showSettingsGearPopupOverlay(c: Context?) {
                 svc,
                 u,
                 "refresh",
-                I18n.resourceString(svc, ControlPanelOverlay.R.string.text_next_wallpaper_b7a1c2),
-                I18n.resourceString(svc, ControlPanelOverlay.R.string.text_skip_to_the_next_reddit_wallpaper),
+                I18n.resourceString(svc, R.string.text_next_wallpaper_b7a1c2),
+                I18n.resourceString(svc, R.string.text_skip_to_the_next_reddit_wallpaper),
                 {
                     closeSheet.run()
                     Toast.makeText(
                             svc,
                             I18n.resourceString(
                                 svc,
-                                ControlPanelOverlay.R.string.text_loading_next_reddit_wallpaper,
+                                R.string.text_loading_next_reddit_wallpaper,
                             ),
                             Toast.LENGTH_SHORT,
                         )!!

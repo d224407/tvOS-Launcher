@@ -62,7 +62,7 @@ internal fun LocalAdb.classifyAdbInstallFailure(raw: String?): AdbInstallResult 
     } else if (tag!!.length > 90) {
         tag = tag.substring(0, 90).trim({ it <= ' ' }) + "…"
     }
-    val upper = s.toUpperCase(java.util.Locale.US)
+    val upper = s.uppercase(java.util.Locale.US)
     if (
         (upper.contains("USER_RESTRICTED") ||
             upper.contains("VERIFICATION_FAILURE") ||

@@ -307,7 +307,7 @@ internal fun NotesCalendarWidgets.parseIcalEvents(ics: String, startWin: Long, e
         } else if (inEvent) {
             val colon = line.indexOf(':')
             if (colon <= 0) continue
-            val key = line.substring(0, colon).toUpperCase(Locale.ROOT)
+            val key = line.substring(0, colon).uppercase(Locale.ROOT)
             val `val` = line.substring(colon + 1).trim({ it <= ' ' })
             if (key == "SUMMARY" || key.startsWith("SUMMARY;")) {
                 summary = `val`
@@ -396,7 +396,7 @@ internal fun NotesCalendarWidgets.createCalendarWidgetCard(host: MainActivity?):
     val now = Date()
     val loc = I18n.locale(host)
     val dowTv = TextView(host)
-    dowTv.setText(SimpleDateFormat("EEE", loc).format(now).toUpperCase(loc))
+    dowTv.setText(SimpleDateFormat("EEE", loc).format(now).uppercase(loc))
     dowTv.setTextColor(Color.WHITE)
     dowTv.setTextSize(TypedValue.COMPLEX_UNIT_SP, 8.5f)
     dowTv.setTypeface(Ui.font(host, "semibold"))
@@ -698,7 +698,7 @@ internal fun NotesCalendarWidgets.showCalendarModal(host: MainActivity?) {
                         dayHeader = I18n.resourceString(host, R.string.cal_header_tomorrow)
                     } else {
                         dayHeader =
-                            dayFmt.format(Date(ev.startMs)).toUpperCase(I18n.locale(host))
+                            dayFmt.format(Date(ev.startMs)).uppercase(I18n.locale(host))
                     }
                     if (dayHeader != lastDayHeader) {
                         lastDayHeader = dayHeader

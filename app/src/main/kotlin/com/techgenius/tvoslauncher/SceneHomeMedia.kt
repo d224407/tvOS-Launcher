@@ -204,7 +204,7 @@ internal fun SceneHome.loadWatchCardsForPackage(pkg: String?): List<WatchCardDat
                     if (out.size >= MAX_SHELF_ITEMS) break
                     val c = WatchCardData()
                     c.key =
-                        cloud.name()!!.toLowerCase(java.util.Locale.ROOT) + ":" + it!!.contentId
+                        cloud.name()!!.lowercase(java.util.Locale.ROOT) + ":" + it!!.contentId
                     c.pkg = pkg
                     c.appName = appName
                     c.title =

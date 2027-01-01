@@ -489,7 +489,7 @@ object Store {
     }
 
     internal fun normalizeTitleKey(t: String?): String {
-        return if (t == null) "" else t.trim({ it <= ' ' }).toLowerCase(java.util.Locale.ROOT)
+        return if (t == null) "" else t.trim({ it <= ' ' }).lowercase(java.util.Locale.ROOT)
     }
 
     internal fun matchesPackage(targetPkg: String?, candidatePkg: String?): Boolean {
@@ -583,7 +583,7 @@ object Store {
 
     internal fun isPriorityChannelName(dName: String?): Boolean {
         if (dName == null || dName.isEmpty()) return false
-        val low = dName.toLowerCase(java.util.Locale.ROOT)
+        val low = dName.lowercase(java.util.Locale.ROOT)
         return (low.contains("continue") ||
             low.contains("watch next") ||
             low.contains("resume") ||
@@ -1078,7 +1078,7 @@ object Store {
 
     fun isYouTubePkg(pkg: String?): Boolean {
         if (pkg == null) return false
-        val p = pkg.toLowerCase(java.util.Locale.ROOT)
+        val p = pkg.lowercase(java.util.Locale.ROOT)
         return p.contains("youtube") ||
             p.contains("smarttube") ||
             p.contains("teamsmart.videomanager")
@@ -1165,8 +1165,8 @@ object Store {
                     host.prepareForAppLaunch()
                     if (Suggestions.start(host, parsed)) {
                         host.overridePendingTransition(
-                            MediaWatchService.R.anim.app_open_enter,
-                            MediaWatchService.R.anim.app_open_exit,
+                            R.anim.app_open_enter,
+                            R.anim.app_open_exit,
                         )
                         host.io.execute({ host.noteLaunched(pkg) })
                         return
@@ -1175,8 +1175,8 @@ object Store {
                         parsed.setPackage(null)
                         if (Suggestions.start(host, parsed)) {
                             host.overridePendingTransition(
-                                MediaWatchService.R.anim.app_open_enter,
-                                MediaWatchService.R.anim.app_open_exit,
+                                R.anim.app_open_enter,
+                                R.anim.app_open_exit,
                             )
                             host.io.execute({ host.noteLaunched(pkg) })
                             return
@@ -1202,7 +1202,7 @@ object Store {
                         .setPackage(pkg)
                 host.prepareForAppLaunch()
                 if (Suggestions.start(host, viewIntent)) {
-                    host.overridePendingTransition(MediaWatchService.R.anim.app_open_enter, MediaWatchService.R.anim.app_open_exit)
+                    host.overridePendingTransition(R.anim.app_open_enter, R.anim.app_open_exit)
                     host.io.execute({ host.noteLaunched(pkg) })
                     return
                 }
@@ -1235,8 +1235,8 @@ object Store {
                         host.prepareForAppLaunch()
                         if (Suggestions.start(host, searchIntent)) {
                             host.overridePendingTransition(
-                                MediaWatchService.R.anim.app_open_enter,
-                                MediaWatchService.R.anim.app_open_exit,
+                                R.anim.app_open_enter,
+                                R.anim.app_open_exit,
                             )
                             host.io.execute({ host.noteLaunched(pkg) })
                         } else if (fallbackAppLaunch != null) {
@@ -1258,7 +1258,7 @@ object Store {
                 if (!pkg!!.isEmpty()) viewIntent.setPackage(pkg)
                 host.prepareForAppLaunch()
                 if (Suggestions.start(host, viewIntent)) {
-                    host.overridePendingTransition(MediaWatchService.R.anim.app_open_enter, MediaWatchService.R.anim.app_open_exit)
+                    host.overridePendingTransition(R.anim.app_open_enter, R.anim.app_open_exit)
                     host.io.execute({ host.noteLaunched(pkg) })
                     return
                 }
@@ -1266,8 +1266,8 @@ object Store {
                     viewIntent.setPackage(null)
                     if (Suggestions.start(host, viewIntent)) {
                         host.overridePendingTransition(
-                            MediaWatchService.R.anim.app_open_enter,
-                            MediaWatchService.R.anim.app_open_exit,
+                            R.anim.app_open_enter,
+                            R.anim.app_open_exit,
                         )
                         host.io.execute({ host.noteLaunched(pkg) })
                         return
@@ -1302,7 +1302,7 @@ object Store {
             vi.putExtra("force_fullscreen", true)
             host!!.prepareForAppLaunch()
             if (Suggestions.start(host, vi)) {
-                host.overridePendingTransition(MediaWatchService.R.anim.app_open_enter, MediaWatchService.R.anim.app_open_exit)
+                host.overridePendingTransition(R.anim.app_open_enter, R.anim.app_open_exit)
                 host.io.execute({ host.noteLaunched(pkg) })
                 return true
             }

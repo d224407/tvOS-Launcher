@@ -148,7 +148,7 @@ internal fun CleanYourTv.getSelectedModelSummary(c: Context?): String? {
  */
 internal fun CleanYourTv.detectOemFamilyFromPackage(pkg: String?): String {
     if (pkg == null || pkg.isEmpty()) return ""
-    val low = pkg.toLowerCase(Locale.US)
+    val low = pkg.lowercase(Locale.US)
     if (
         (low.startsWith("com.tcl.") ||
             low.startsWith("cn.tcl.") ||
@@ -273,7 +273,7 @@ internal fun CleanYourTv.detectOemFamilyFromPackage(pkg: String?): String {
 
 internal fun CleanYourTv.detectOemFamiliesForModel(entry: ModelEntry): Set<String?> {
     val families = HashSet<String?>()
-    val text = (entry.slug + " " + entry.title + " " + entry.headerMeta).toLowerCase(Locale.US)
+    val text = (entry.slug + " " + entry.title + " " + entry.headerMeta).lowercase(Locale.US)
     if (
         text.contains("tcl") ||
             text.contains("ffalcon") ||
@@ -343,15 +343,15 @@ internal fun CleanYourTv.findHardwareMatches(c: Context?): HardwareMatchResult {
     val device = if (Build.DEVICE != null) Build.DEVICE!!.trim({ it <= ' ' }) else ""
     val product = if (Build.PRODUCT != null) Build.PRODUCT!!.trim({ it <= ' ' }) else ""
 
-    val modelLower = model.toLowerCase(Locale.US)
-    val brandLower = brand.toLowerCase(Locale.US)
-    val manufLower = manufacturer.toLowerCase(Locale.US)
-    val deviceLower = device.toLowerCase(Locale.US)
-    val productLower = product.toLowerCase(Locale.US)
+    val modelLower = model.lowercase(Locale.US)
+    val brandLower = brand.lowercase(Locale.US)
+    val manufLower = manufacturer.lowercase(Locale.US)
+    val deviceLower = device.lowercase(Locale.US)
+    val productLower = product.lowercase(Locale.US)
 
     val modelSlugGuess =
         (brand + " " + model)
-            .toLowerCase(Locale.US)
+            .lowercase(Locale.US)
             .replace(("[^a-z0-9]+").toRegex(), "-")
             .replace(("^-|-$").toRegex(), "")
     val modelOnlySlugGuess =
@@ -367,9 +367,9 @@ internal fun CleanYourTv.findHardwareMatches(c: Context?): HardwareMatchResult {
     val similarMatches = ArrayList<ModelMatch?>()
 
     for (entry in loadIndex(c)) {
-        val slugLow = entry!!.slug!!.toLowerCase(Locale.US)
-        val titleLow = entry.title!!.toLowerCase(Locale.US)
-        val metaLow = entry.headerMeta!!.toLowerCase(Locale.US)
+        val slugLow = entry!!.slug!!.lowercase(Locale.US)
+        val titleLow = entry.title!!.lowercase(Locale.US)
+        val metaLow = entry.headerMeta!!.lowercase(Locale.US)
 
         var score = 0
         val reasons = ArrayList<String?>()
@@ -527,7 +527,7 @@ internal fun CleanYourTv.findPackageSimilarityMatches(c: Context?, installedPkgs
                 (if (Build.DEVICE != null) Build.DEVICE else "") +
                 " " +
                 (if (Build.PRODUCT != null) Build.PRODUCT else "")))
-            .toLowerCase(Locale.US)
+            .lowercase(Locale.US)
     if (hwText.contains("tcl") || hwText.contains("ffalcon") || hwText.contains("thomson"))
         tvOemFamilies.add("tcl")
     if (hwText.contains("philips") || hwText.contains("tpv") || hwText.contains("droidtv"))
@@ -560,13 +560,13 @@ internal fun CleanYourTv.findPackageSimilarityMatches(c: Context?, installedPkgs
         tvOemFamilies.add("vestel")
 
     val deviceLow =
-        if (Build.DEVICE != null) Build.DEVICE!!.trim({ it <= ' ' }).toLowerCase(Locale.US)
+        if (Build.DEVICE != null) Build.DEVICE!!.trim({ it <= ' ' }).lowercase(Locale.US)
         else ""
     val productLow =
-        if (Build.PRODUCT != null) Build.PRODUCT!!.trim({ it <= ' ' }).toLowerCase(Locale.US)
+        if (Build.PRODUCT != null) Build.PRODUCT!!.trim({ it <= ' ' }).lowercase(Locale.US)
         else ""
     val modelLow =
-        if (Build.MODEL != null) Build.MODEL!!.trim({ it <= ' ' }).toLowerCase(Locale.US)
+        if (Build.MODEL != null) Build.MODEL!!.trim({ it <= ' ' }).lowercase(Locale.US)
         else ""
 
     val matches = ArrayList<ModelMatch?>()
@@ -603,7 +603,7 @@ internal fun CleanYourTv.findPackageSimilarityMatches(c: Context?, installedPkgs
         for (f in tvOemFamilies) {
             if (modelFamilies.contains(f)) {
                 familyMatched = true
-                matchedFamilyName = f!!.toUpperCase(Locale.US)
+                matchedFamilyName = f!!.uppercase(Locale.US)
                 break
             }
         }
@@ -632,7 +632,7 @@ internal fun CleanYourTv.findPackageSimilarityMatches(c: Context?, installedPkgs
                 Math.min(totalMatched, 12) * 2) - (foreignOemCount * 12))
 
         val metaLow =
-            (entry.slug + " " + entry.title + " " + entry.headerMeta).toLowerCase(Locale.US)
+            (entry.slug + " " + entry.title + " " + entry.headerMeta).lowercase(Locale.US)
         if (!modelLow.isEmpty() && modelLow.length >= 3 && metaLow.contains(modelLow)) {
             score += 180
         }

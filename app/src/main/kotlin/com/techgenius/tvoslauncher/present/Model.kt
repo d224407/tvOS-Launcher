@@ -328,12 +328,12 @@ object Model {
 
     fun typeFromWire(v: String?): String? {
         if (v == null) return null
-        val t = v.trim({ it <= ' ' }).toLowerCase(Locale.US)
+        val t = v.trim({ it <= ' ' }).lowercase(Locale.US)
         return if (IMAGE == t || VIDEO == t || WEBPAGE == t) t else null
     }
 
     fun fitFromWire(v: String?): String {
-        val t = if (v == null) "" else v.trim({ it <= ' ' }).toLowerCase(Locale.US)
+        val t = if (v == null) "" else v.trim({ it <= ' ' }).lowercase(Locale.US)
         return if (COVER == t || FILL == t) t else CONTAIN
     }
 
@@ -346,7 +346,7 @@ object Model {
     fun extension(name: String?): String {
         if (name == null) return ""
         val dot = name.lastIndexOf('.')
-        return if (dot < 0) "" else name.substring(dot + 1).toLowerCase(Locale.US)
+        return if (dot < 0) "" else name.substring(dot + 1).lowercase(Locale.US)
     }
 
     fun nul(o: Any?): Any {

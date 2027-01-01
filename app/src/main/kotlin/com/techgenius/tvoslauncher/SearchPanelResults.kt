@@ -42,7 +42,7 @@ import java.util.LinkedHashMap
 import java.util.concurrent.Executors
 
 internal fun SearchPanel.renderTitlesTab(q: String) {
-    val key = q.toLowerCase()
+    val key = q.lowercase()
     titleRow =
         addRow(I18n.resourceString(a, R.string.text_movies_tv), ArrayList<View?>(), dp(162f))
     val hit = cache.get(key)
@@ -175,7 +175,7 @@ internal fun SearchPanel.fetchTitles() {
     val q = q()
     if (q.length < 2 || closed) return
     val g = gen
-    val key = q.toLowerCase()
+    val key = q.lowercase()
     if (Search.titlesEnabled(a) && !cache.containsKey(key)) {
         net!!.execute({
             var r: List<Search.Title?>? = null
@@ -242,7 +242,7 @@ internal fun SearchPanel.fillTitles(ts: List<Search.Title?>?) {
     val cards = ArrayList<View?>()
     for (t in ts) cards.add(titleCard(t!!))
     setItems(titleRow!!, cards)
-    val sh = stremioCache.get(q().toLowerCase())
+    val sh = stremioCache.get(q().lowercase())
     if (sh != null) fillStremio(sh)
 }
 

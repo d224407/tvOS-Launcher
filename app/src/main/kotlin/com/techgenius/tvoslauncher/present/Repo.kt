@@ -282,7 +282,7 @@ class Repo(c: Context) {
         }
 
         private fun lower(s: String): String {
-            return s.toLowerCase(Locale.US)
+            return s.lowercase(Locale.US)
         }
     }
 }

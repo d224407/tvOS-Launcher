@@ -92,7 +92,7 @@ object I18n {
         if (raw == null || raw.isEmpty()) {
             return LANG_EN
         }
-        var code: String? = raw.trim({ it <= ' ' }).toLowerCase(Locale.US)
+        var code: String? = raw.trim({ it <= ' ' }).lowercase(Locale.US)
         val sep = Math.max(code!!.indexOf('-'), code.indexOf('_'))
         if (sep > 0) {
             code = code.substring(0, sep)

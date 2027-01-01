@@ -504,7 +504,7 @@ class PresentationActivity : Activity(), AdminServer.Gateway {
     }
 
     fun doControl(command: String) {
-        when (command.toLowerCase(Locale.US)) {
+        when (command.lowercase(Locale.US)) {
             "play" ->
                 if (!playing) {
                     playing = true
@@ -1146,7 +1146,7 @@ class PresentationActivity : Activity(), AdminServer.Gateway {
             val scheme = r.getUrl()!!.getScheme()
             if ("http" != scheme && "https" != scheme) return false
             val path = r.getUrl()!!.getPath()
-            return path != null && path.toLowerCase(Locale.US).endsWith(".css")
+            return path != null && path.lowercase(Locale.US).endsWith(".css")
         }
 
         fun webViewMajor(): Int {

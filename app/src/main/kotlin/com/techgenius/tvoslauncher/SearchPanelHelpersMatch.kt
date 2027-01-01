@@ -151,8 +151,8 @@ internal fun SearchPanel.changed() {
     val q = q()
     if (
         (q.length >= 2 &&
-            (((Search.titlesEnabled(a) && !cache.containsKey(q.toLowerCase())) ||
-                !inAppCache.containsKey(q.toLowerCase()))))
+            (((Search.titlesEnabled(a) && !cache.containsKey(q.lowercase())) ||
+                !inAppCache.containsKey(q.lowercase()))))
     ) {
         host.handler()!!.postDelayed(fetch, DEBOUNCE_MS)
     }
@@ -172,7 +172,7 @@ internal fun SearchPanel.render() {
     titleRow = stremioRow
     titleStatus = null
     val q = q()
-    val key = q.toLowerCase()
+    val key = q.lowercase()
     val groupedInApp =
         if (q.length >= 2) groupInAppByPkg(inAppCache.get(key))
         else LinkedHashMap<String?, List<Search.InAppResult?>?>()
@@ -458,7 +458,7 @@ internal fun SearchPanel.addNote(s: String?) {
 internal fun SearchPanel.fillStremio(ts: List<Search.Title?>?) {
     if (TAB_ALL != activeTab && TAB_TITLES != activeTab) return
     val listed = HashSet<String?>()
-    val jw = cache.get(q().toLowerCase())
+    val jw = cache.get(q().lowercase())
     if (jw != null) for (t in jw) if (!t!!.imdb!!.isEmpty()) listed.add(t.imdb)
     val cards = ArrayList<View?>()
     for (t in ts!!) if (!listed.contains(t!!.imdb)) cards.add(titleCard(t))
@@ -722,7 +722,7 @@ internal fun SearchPanel.rebuildTabs(q: String, groupedInApp: Map<String?, List<
     val tabs = ArrayList<Array<String?>?>()
     tabs.add(arrayOf<String?>(TAB_ALL, I18n.resourceString(a, R.string.search_tab_all)))
     if (Search.titlesEnabled(a)) {
-        val tHits = cache.get(q.toLowerCase())
+        val tHits = cache.get(q.lowercase())
         var tLabel = I18n.resourceString(a, R.string.text_movies_tv)
         if (tHits != null && !tHits.isEmpty()) tLabel += " (" + tHits.size + ")"
         tabs.add(arrayOf<String?>(TAB_TITLES, tLabel))

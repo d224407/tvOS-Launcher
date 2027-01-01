@@ -271,7 +271,7 @@ internal fun CustomMedia.scaleCenterCropOrFit(
 
 internal fun CustomMedia.decodeImageOrIco(file: File?, maxW: Int, maxH: Int): Bitmap? {
     if (file == null || !file.exists() || !file.isFile()) return null
-    val name = file.getName().toLowerCase(Locale.US)
+    val name = file.getName().lowercase(Locale.US)
     if (name.endsWith(".ico")) {
         try {
             val bytes = readFileBytes(file, 16 * 1024 * 1024)
@@ -518,7 +518,7 @@ internal fun CustomMedia.onActivityResult(reqCode: Int, resCode: Int, data: Inte
 }
 
 internal fun CustomMedia.matchesImageExtension(name: String, allowIco: Boolean): Boolean {
-    val low = name.toLowerCase(Locale.US)
+    val low = name.lowercase(Locale.US)
     if (low.endsWith(".jpg") || low.endsWith(".jpeg") || low.endsWith(".png")) return true
     return allowIco && low.endsWith(".ico")
 }

@@ -928,7 +928,7 @@ class PowerService : AccessibilityService() {
 
                 // Escape Android FallbackHome (e.g. Xiaomi MiTV-ASTP0 when stock launcher is
                 // disabled)
-                val lowCls = clsName.toLowerCase(java.util.Locale.US)
+                val lowCls = clsName.lowercase(java.util.Locale.US)
                 if (lowCls.contains("fallbackhome")) {
                     var unlocked = true
                     if (Build.VERSION.SDK_INT >= 24) {
@@ -1095,7 +1095,7 @@ class PowerService : AccessibilityService() {
         fun isTransientOverlayOrIme(pkg: String?): Boolean {
             if (pkg == null || pkg.isEmpty()) return true
             if ("com.android.systemui" == pkg || "android" == pkg) return true
-            val lower = pkg.toLowerCase(java.util.Locale.US)
+            val lower = pkg.lowercase(java.util.Locale.US)
             return (lower.contains("inputmethod") ||
                 lower.contains("keyboard") ||
                 lower.contains("gboard") ||
@@ -1207,7 +1207,7 @@ class PowerService : AccessibilityService() {
         internal fun isGameOrEmulatorPackage(c: Context?, pkg: String?): Boolean {
             if (c == null || pkg == null || pkg.isEmpty()) return false
             if (pkg == c.getPackageName()) return false
-            val lower = pkg.toLowerCase(java.util.Locale.US)
+            val lower = pkg.lowercase(java.util.Locale.US)
             if (
                 (lower.contains("ppsspp") ||
                     lower.contains("retroarch") ||
@@ -1524,12 +1524,12 @@ class PowerService : AccessibilityService() {
         ): AccessibilityNodeInfo? {
             if (n == null) return null
             val id =
-                if (n.getViewIdResourceName() != null) n.getViewIdResourceName()!!.toLowerCase()
+                if (n.getViewIdResourceName() != null) n.getViewIdResourceName()!!.lowercase()
                 else ""
-            val txt = if (n.getText() != null) n.getText()!!.toString().toLowerCase() else ""
+            val txt = if (n.getText() != null) n.getText()!!.toString().lowercase() else ""
             val desc =
                 if (n.getContentDescription() != null)
-                    n.getContentDescription()!!.toString().toLowerCase()
+                    n.getContentDescription()!!.toString().lowercase()
                 else ""
             for (s in needles) {
                 if (id.contains(s!!) || txt == s || desc == s) {
@@ -1652,7 +1652,7 @@ class PowerService : AccessibilityService() {
                 } catch (ignored: Throwable) {}
             }
             val resId =
-                if (n.getViewIdResourceName() != null) n.getViewIdResourceName()!!.toLowerCase()
+                if (n.getViewIdResourceName() != null) n.getViewIdResourceName()!!.lowercase()
                 else ""
             val txt = if (n.getText() != null) n.getText()!!.toString().trim({ it <= ' ' }) else ""
             val desc =

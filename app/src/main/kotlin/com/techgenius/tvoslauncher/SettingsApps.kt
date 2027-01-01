@@ -200,7 +200,7 @@ internal fun SettingsActivity.pageApps() {
 
     // One section per streaming app with a continue-watching popup on its dock tile.
     for (cloud in arrayOf<WatchCloud?>(NuvioCloud(this), StremioCloud(this))) {
-        section(cloud!!.name()!!.toUpperCase(java.util.Locale.ROOT))
+        section(cloud!!.name()!!.uppercase(java.util.Locale.ROOT))
         row(
             I18n.resourceString(this@pageApps, R.string.text_continue_watching_on_dock),
             {

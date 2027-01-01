@@ -67,7 +67,7 @@ internal fun CleanYourTv.findExamplesDir(baseDir: File?): File? {
         for (ch in children) {
             if (
                 ch!!.isDirectory() &&
-                    ch.getName().toLowerCase(Locale.US).startsWith("cleanyourtv")
+                    ch.getName().lowercase(Locale.US).startsWith("cleanyourtv")
             ) {
                 val ex = File(ch, "examples")
                 if (ex.isDirectory()) return ex
@@ -184,7 +184,7 @@ internal fun CleanYourTv.getDebloatStatusSummary(c: Context?): String? {
 internal fun CleanYourTv.isGenericOrStreamingPackage(pkg: String?): Boolean {
     if (pkg == null || pkg.isEmpty()) return true
     if (GENERIC_GOOGLE_PKGS.contains(pkg)) return true
-    val low = pkg.toLowerCase(Locale.US)
+    val low = pkg.lowercase(Locale.US)
     if (
         (low.startsWith("com.android.") ||
             low.startsWith("com.google.") ||
@@ -240,7 +240,7 @@ internal fun CleanYourTv.isGenericOrStreamingPackage(pkg: String?): Boolean {
 internal fun CleanYourTv.tokenize(s: String?): List<String?> {
     if (s == null || s.isEmpty()) return emptyList<String?>()
     val norm =
-        s.toLowerCase(Locale.US).replace(("[^a-z0-9]+").toRegex(), " ").trim({ it <= ' ' })
+        s.lowercase(Locale.US).replace(("[^a-z0-9]+").toRegex(), " ").trim({ it <= ' ' })
     if (norm.isEmpty()) return emptyList<String?>()
     val out = ArrayList<String?>()
     for (p in norm.split(("\\s+").toRegex()).dropLastWhile({ it.isEmpty() }).toTypedArray()) {
@@ -365,7 +365,7 @@ internal fun CleanYourTv.looksLikePackageName(s: String?): Boolean {
 
 internal fun CleanYourTv.isOptionalChoicePackage(pkg: String?, comment: String?): Boolean {
     if (comment != null) {
-        val low = comment.toLowerCase(Locale.US)
+        val low = comment.lowercase(Locale.US)
         if (low.contains("choice") || low.contains("optional")) return true
     }
     return ("com.google.android.katniss" == pkg ||
@@ -859,7 +859,7 @@ internal fun CleanYourTv.resolvePackageLabel(c: Context, pkg: String?): String? 
  */
 internal fun CleanYourTv.isCriticalProtectedService(pkg: String?, appLabel: String?): Boolean {
     if (pkg != null) {
-        val lowPkg = pkg.toLowerCase(Locale.US)
+        val lowPkg = pkg.lowercase(Locale.US)
         if (
             (lowPkg == "com.xiaomi.bluetooth" ||
                 lowPkg == "com.mi.bluetooth" ||
@@ -872,7 +872,7 @@ internal fun CleanYourTv.isCriticalProtectedService(pkg: String?, appLabel: Stri
         }
     }
     if (appLabel != null) {
-        val lowLabel = appLabel.toLowerCase(Locale.US).replace(" ", "")
+        val lowLabel = appLabel.lowercase(Locale.US).replace(" ", "")
         if (lowLabel.contains("mibluetooth")) {
             return true
         }

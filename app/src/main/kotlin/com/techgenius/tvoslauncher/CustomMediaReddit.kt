@@ -421,7 +421,7 @@ internal fun CustomMedia.extractRedditPostImageUrl(c: Context?, post: org.json.J
     }
     if (!landscapeOk) return null
     val directUrl = post.optString("url_overridden_by_dest", post.optString("url", ""))
-    val lower = directUrl.toLowerCase(java.util.Locale.US)
+    val lower = directUrl.lowercase(java.util.Locale.US)
     val isDirectImage =
         (lower.endsWith(".jpg") ||
             lower.endsWith(".jpeg") ||
@@ -466,7 +466,7 @@ internal fun CustomMedia.fetchRedditImageUrls(c: Context?, scope: String?): List
         val endpoints =
             arrayOf<String?>(
                 "https://arctic-shift.photon-reddit.com/api/posts/search?subreddit=" +
-                    sub!!.toLowerCase(java.util.Locale.US) +
+                    sub!!.lowercase(java.util.Locale.US) +
                     "&limit=40",
                 "https://api.pullpush.io/reddit/search/submission/?subreddit=" +
                     encSub +

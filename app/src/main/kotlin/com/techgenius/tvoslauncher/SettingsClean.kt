@@ -438,13 +438,13 @@ internal fun SettingsActivity.subMenuCytManualDebloat() {
         },
     )
 
-    val q = cytManualFilterQuery!!.trim({ it <= ' ' }).toLowerCase(java.util.Locale.US)
+    val q = cytManualFilterQuery!!.trim({ it <= ' ' }).lowercase(java.util.Locale.US)
     val filtered = ArrayList<CleanYourTv.DebloatItem?>()
     for (it in cytManualItems!!) {
         if (
             (q.isEmpty() ||
-                it!!.appLabel!!.toLowerCase(java.util.Locale.US).contains(q) ||
-                it.pkg!!.toLowerCase(java.util.Locale.US).contains(q))
+                it!!.appLabel!!.lowercase(java.util.Locale.US).contains(q) ||
+                it.pkg!!.lowercase(java.util.Locale.US).contains(q))
         ) {
             filtered.add(it)
         }

@@ -79,7 +79,7 @@ internal fun AppUpdater.checkForUpdates(c: Context?, cb: CheckCallback?) {
                         for (i in 0 until assets.length()) {
                             val asset = assets.optJSONObject(i)
                             if (asset == null) continue
-                            val name = asset.optString("name", "").toLowerCase()
+                            val name = asset.optString("name", "").lowercase()
                             val dl = asset.optString("browser_download_url", "")
                             if (name.endsWith(".apk") && !dl.isEmpty()) {
                                 apkUrl = dl

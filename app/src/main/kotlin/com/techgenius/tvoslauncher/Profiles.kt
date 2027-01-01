@@ -300,7 +300,7 @@ object Profiles {
         for (p in parts) {
             if (!p.isEmpty() && sb.length < 2) sb.appendCodePoint(p.codePointAt(0))
         }
-        return if (sb.length == 0) "?" else sb.toString().toUpperCase()
+        return if (sb.length == 0) "?" else sb.toString().uppercase(java.util.Locale.getDefault())
     }
 
     /** Profile bubble: pastel disc with the profile's emoji (initials as a fallback). */

@@ -142,7 +142,7 @@ internal fun ControlPanelOverlay.hasExternalAmbientApp(c: Context?): Boolean {
         }
         for (ai in pm.getInstalledApplications(0)) {
             if (ai == null || ai.packageName == null) continue
-            val p = ai.packageName!!.toLowerCase(java.util.Locale.ROOT)
+            val p = ai.packageName!!.lowercase(java.util.Locale.ROOT)
             if (p.contains("backdrop") || p.contains("dreamx") || p.contains("ambient")) {
                 return true
             }

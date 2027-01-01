@@ -167,7 +167,7 @@ internal fun MainActivity.keyboardSearch(ev: KeyEvent): Boolean {
         else ev.getUnicodeChar()
     if (!shortcut && !Character.isLetterOrDigit(ch)) return false
     swallowUp = true // the key's release must not reach the search screen
-    showSearch(if (shortcut) null else (ch.toChar()).toString().toLowerCase())
+    showSearch(if (shortcut) null else (ch.toChar()).toString().lowercase())
     return true
 }
 

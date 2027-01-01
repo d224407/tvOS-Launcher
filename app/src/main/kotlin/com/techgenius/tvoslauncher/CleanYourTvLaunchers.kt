@@ -180,7 +180,7 @@ internal fun CleanYourTv.isPackageCurrentlyEnabled(
  */
 internal fun CleanYourTv.isExcludedFromLauncherList(pkg: String?, activityName: String?): Boolean {
     if (pkg == null || pkg.isEmpty()) return true
-    val lowPkg = pkg.toLowerCase(Locale.US)
+    val lowPkg = pkg.lowercase(Locale.US)
     if (
         ("android" == lowPkg ||
             lowPkg.startsWith("com.android.internal") ||
@@ -211,7 +211,7 @@ internal fun CleanYourTv.isExcludedFromLauncherList(pkg: String?, activityName: 
         return true
     }
     if (activityName != null) {
-        val lowAct = activityName.toLowerCase(Locale.US)
+        val lowAct = activityName.lowercase(Locale.US)
         if (
             (lowAct.contains("resolveractivity") ||
                 lowAct.contains("fallbackhome") ||

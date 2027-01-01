@@ -173,7 +173,7 @@ internal class OverlaySession(
         hdr.addView(statusDot, dlp)
 
         titleTv = TextView(winCtx)
-        titleTv!!.setText(I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_autopair_title))
+        titleTv!!.setText(I18n.resourceString(appCtx, R.string.adb_wifi_autopair_title))
         titleTv!!.setTextColor(Color.WHITE)
         Ui.textSize(titleTv!!, 13.5f)
         titleTv!!.setTypeface(Ui.font(appCtx, "semibold"))
@@ -204,8 +204,8 @@ internal class OverlaySession(
         statusTv!!.setText(
             I18n.resourceString(
                 appCtx,
-                if (useAccessibility) AdbWifi.R.string.adb_wifi_overlay_instr_a11y
-                else AdbWifi.R.string.adb_wifi_overlay_instr_keypad,
+                if (useAccessibility) R.string.adb_wifi_overlay_instr_a11y
+                else R.string.adb_wifi_overlay_instr_keypad,
             )
         )
         val slp =
@@ -220,7 +220,7 @@ internal class OverlaySession(
         detailTv!!.setTextColor(-0x6c3a03)
         Ui.textSize(detailTv!!, 11f)
         detailTv!!.setTypeface(Ui.font(appCtx, "medium"))
-        detailTv!!.setText(I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_listening))
+        detailTv!!.setText(I18n.resourceString(appCtx, R.string.adb_wifi_listening))
         val dtlp =
             LinearLayout.LayoutParams(
                 ViewGroup.LayoutParams.MATCH_PARENT,
@@ -325,9 +325,9 @@ internal class OverlaySession(
                 val token = rows[r]!![k]
                 var label = token
                 if ("PAIR" == token)
-                    label = I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_btn_pair)
+                    label = I18n.resourceString(appCtx, R.string.adb_wifi_btn_pair)
                 else if ("HIDE" == token)
-                    label = I18n.resourceString(appCtx, AdbWifi.R.string.text_close)
+                    label = I18n.resourceString(appCtx, R.string.text_close)
                 val btn = makeKeyBtn(label, "PAIR" == token)
                 btn.setOnClickListener({ v -> onKeypadPress(token) })
                 val blp =
@@ -393,7 +393,7 @@ internal class OverlaySession(
         if (code.length != 6) {
             setBannerStyle(
                 -0xa61f5,
-                I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_enter_6_digits),
+                I18n.resourceString(appCtx, R.string.adb_wifi_enter_6_digits),
                 detailTv!!.getText()!!.toString(),
             )
             return
@@ -403,7 +403,7 @@ internal class OverlaySession(
         if (port <= 0) {
             setBannerStyle(
                 -0xa61f5,
-                I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_waiting_mdns),
+                I18n.resourceString(appCtx, R.string.adb_wifi_waiting_mdns),
                 detailTv!!.getText()!!.toString(),
             )
             return
@@ -427,8 +427,8 @@ internal class OverlaySession(
         keypadBox!!.setVisibility(View.VISIBLE)
         setBannerStyle(
             -0xc47d0a,
-            I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_keypad_prompt),
-            I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_detected_pair_port, port),
+            I18n.resourceString(appCtx, R.string.adb_wifi_keypad_prompt),
+            I18n.resourceString(appCtx, R.string.adb_wifi_detected_pair_port, port),
         )
         // Anchor bottom-left so Android TV's right-side pairing dialog stays 100% visible!
         wlp!!.flags =
@@ -534,7 +534,7 @@ internal class OverlaySession(
                                             detailTv!!.setText(
                                                 I18n.resourceString(
                                                     appCtx,
-                                                    AdbWifi.R.string.adb_wifi_pair_service_found,
+                                                    R.string.adb_wifi_pair_service_found,
                                                     p,
                                                 )
                                             )
@@ -589,7 +589,7 @@ internal class OverlaySession(
                                             detailTv!!.setText(
                                                 I18n.resourceString(
                                                     appCtx,
-                                                    AdbWifi.R.string.adb_wifi_connect_port_found,
+                                                    R.string.adb_wifi_connect_port_found,
                                                     p,
                                                 )
                                             )
@@ -620,7 +620,7 @@ internal class OverlaySession(
                 detailTv!!.setText(
                     I18n.resourceString(
                         appCtx,
-                        AdbWifi.R.string.adb_wifi_connect_port_found,
+                        R.string.adb_wifi_connect_port_found,
                         scan.connectPort,
                     )
                 )
@@ -665,8 +665,8 @@ internal class OverlaySession(
         collapseKeypad()
         setBannerStyle(
             -0xa61f5,
-            I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_autopairing),
-            I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_port_code_detail, port, code),
+            I18n.resourceString(appCtx, R.string.adb_wifi_autopairing),
+            I18n.resourceString(appCtx, R.string.adb_wifi_port_code_detail, port, code),
         )
 
         AdbWifi.pairAsync(
@@ -682,8 +682,8 @@ internal class OverlaySession(
                     LocalAdb.setAdbMode(appCtx, LocalAdb.ADB_MODE_WIFI)
                     setBannerStyle(
                         -0xdd3aa2,
-                        I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_paired_granting),
-                        I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_paired_success_sub),
+                        I18n.resourceString(appCtx, R.string.adb_wifi_paired_granting),
+                        I18n.resourceString(appCtx, R.string.adb_wifi_paired_success_sub),
                     )
                     Thread(
                             {
@@ -708,8 +708,8 @@ internal class OverlaySession(
                                                 I18n.resourceString(
                                                     appCtx,
                                                     if (grantedOk)
-                                                        AdbWifi.R.string.adb_wifi_ready_all_granted
-                                                    else AdbWifi.R.string.adb_wifi_paired_short,
+                                                        R.string.adb_wifi_ready_all_granted
+                                                    else R.string.adb_wifi_paired_short,
                                                 )
                                             val detailStr: String?
                                             if (cp > 0) {
@@ -717,10 +717,10 @@ internal class OverlaySession(
                                                     I18n.resourceString(
                                                         appCtx,
                                                         if (toSetup)
-                                                            AdbWifi.R.string
+                                                            R.string
                                                                 .adb_wifi_connected_returning_setup
                                                         else
-                                                            AdbWifi.R.string
+                                                            R.string
                                                                 .adb_wifi_connected_returning_settings,
                                                         cp,
                                                     )
@@ -729,9 +729,9 @@ internal class OverlaySession(
                                                     I18n.resourceString(
                                                         appCtx,
                                                         if (toSetup)
-                                                            AdbWifi.R.string.adb_wifi_returning_setup
+                                                            R.string.adb_wifi_returning_setup
                                                         else
-                                                            AdbWifi.R.string.adb_wifi_returning_settings,
+                                                            R.string.adb_wifi_returning_settings,
                                                     )
                                             }
                                             setBannerStyle(-0xdd3aa2, statusStr, detailStr)
@@ -845,7 +845,7 @@ internal class OverlaySession(
                 } else {
                     setBannerStyle(
                         -0x10bbbc,
-                        I18n.resourceString(appCtx, AdbWifi.R.string.adb_wifi_pair_failed_banner),
+                        I18n.resourceString(appCtx, R.string.adb_wifi_pair_failed_banner),
                         if (detail != null) detail else "TLS/SPAKE2 error",
                     )
                     manualCode.setLength(0)

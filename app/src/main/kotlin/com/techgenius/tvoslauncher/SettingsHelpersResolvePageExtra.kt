@@ -810,7 +810,7 @@ internal fun SettingsActivity.bindCustomThumbAsync(
 
 /** Sub-heading (.shead in couch-tv). */
 internal fun SettingsActivity.section(name: String) {
-    val t = SettingsText.section(this, name.toUpperCase(I18n.locale(this)))
+    val t = SettingsText.section(this, name.uppercase(I18n.locale(this)))
     val lp =
         LinearLayout.LayoutParams(
             ViewGroup.LayoutParams.WRAP_CONTENT,

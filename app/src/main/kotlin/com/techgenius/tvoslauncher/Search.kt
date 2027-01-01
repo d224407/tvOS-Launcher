@@ -205,7 +205,7 @@ object Search {
     /** Lower case, letters and digits only (so "Sony LIV" == "sonyliv"). */
     fun norm(s: String): String {
         val b = StringBuilder()
-        for (ch in s.toLowerCase(Locale.ROOT).toCharArray()) if (Character.isLetterOrDigit(ch))
+        for (ch in s.lowercase(Locale.ROOT).toCharArray()) if (Character.isLetterOrDigit(ch))
             b.append(ch)
         return b.toString()
     }
@@ -215,8 +215,8 @@ object Search {
      * it, 3 a keyword starts with it; -1 no match.
      */
     fun score(name: String, keywords: String?, q: String): Int {
-        val n = name.toLowerCase(Locale.ROOT)
-        val query = q.toLowerCase(Locale.ROOT).trim({ it <= ' ' })
+        val n = name.lowercase(Locale.ROOT)
+        val query = q.lowercase(Locale.ROOT).trim({ it <= ' ' })
         if (query.isEmpty()) return -1
         if (n.startsWith(query) || norm(n).startsWith(norm(query))) return 0
         for (w in
@@ -244,7 +244,7 @@ object Search {
             if ((countries != null && !countries.isEmpty())) countries.get(0)
             else HomeDashboard.defaultCountryForUiLang(c)
         if (country == null || country.trim({ it <= ' ' }).isEmpty()) country = "US"
-        country = country.trim({ it <= ' ' }).toUpperCase(Locale.US)
+        country = country.trim({ it <= ' ' }).uppercase(Locale.US)
         if ("AZ" == country) country = "TR"
 
         var lang = I18n.getLang(c)
@@ -660,7 +660,7 @@ object Search {
 
     fun isDefaultExcludedSearchApp(pkg: String?): Boolean {
         if (pkg == null || pkg.isEmpty()) return true
-        val p = pkg.toLowerCase(Locale.ROOT)
+        val p = pkg.lowercase(Locale.ROOT)
         // Google Play Store, MX Player / Pro, Calendar apps, App Manager / activity interceptors,
         // file managers, browsers, and utility apps that shouldn't pollute TV media search by
         // default.
@@ -958,7 +958,7 @@ object Search {
                         pkg,
                         if (pkg!!.contains("smart")) "SmartTube" else "YouTube",
                     )
-                if (seenYtLabels.add(lbl!!.toLowerCase(Locale.ROOT))) {
+                if (seenYtLabels.add(lbl!!.lowercase(Locale.ROOT))) {
                     val e = AppSearchEntry()
                     e.pkg = pkg
                     e.label = lbl
@@ -1053,7 +1053,7 @@ object Search {
                         while (cur.moveToNext() && count < 10 && out.size < maxTotal) {
                             val title = colStr(cur, SearchManager.SUGGEST_COLUMN_TEXT_1)
                             if (title.isEmpty()) continue
-                            val dedup = pkg + "|" + title.toLowerCase(Locale.ROOT)
+                            val dedup = pkg + "|" + title.lowercase(Locale.ROOT)
                             if (!seenKeys.add(dedup)) continue
 
                             val r = InAppResult()

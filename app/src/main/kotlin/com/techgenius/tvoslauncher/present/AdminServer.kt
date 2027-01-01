@@ -284,7 +284,7 @@ class AdminServer(
         } else if (p == "/api/playback/status" && "GET" == r.method) {
             json(out, 200, JSONObject().put("playback", gateway!!.status()!!.toJson()))
         } else if (p == "/api/playback/control" && "POST" == r.method) {
-            val cmd = body(r).optString("command").toLowerCase(Locale.US)
+            val cmd = body(r).optString("command").lowercase(Locale.US)
             if (
                 !cmd.matches(
                     ("play|pause|next|previous|restart|showconnectioninfo|connectinfo|connection")
@@ -471,7 +471,7 @@ class AdminServer(
                                     .split(("\r\n").toRegex())
                                     .dropLastWhile({ it.isEmpty() })
                                     .toTypedArray()) {
-                                if (hl.toLowerCase(Locale.US).startsWith("content-disposition"))
+                                if (hl.lowercase(Locale.US).startsWith("content-disposition"))
                                     disp = hl
                             }
                             val fieldName = param(disp!!, "name")
@@ -642,7 +642,7 @@ class AdminServer(
             val parts = line.split((" ").toRegex()).dropLastWhile({ it.isEmpty() }).toTypedArray()
             if (parts.size < 2) return null
             val r = Req()
-            r.method = parts[0].toUpperCase(Locale.US)
+            r.method = parts[0].uppercase(Locale.US)
             val target = parts[1]
             val q = target.indexOf('?')
             r.path = decode(if (q < 0) target else target.substring(0, q))
@@ -662,7 +662,7 @@ class AdminServer(
                 val colon = h!!.indexOf(':')
                 if (colon > 0)
                     r.headers.put(
-                        h!!.substring(0, colon).trim({ it <= ' ' }).toLowerCase(Locale.US),
+                        h!!.substring(0, colon).trim({ it <= ' ' }).lowercase(Locale.US),
                         h!!.substring(colon + 1).trim({ it <= ' ' }),
                     )
             }
