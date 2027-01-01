@@ -8480,7 +8480,7 @@ class SettingsActivity : androidx.activity.ComponentActivity() {
 
     // ================================================================ Key Navigation
 
-    fun dispatchKeyEvent(ev: KeyEvent?): Boolean {
+    override fun dispatchKeyEvent(ev: KeyEvent): Boolean {
         MainActivity.navSound(this, ev!!)
         var k = ev.getKeyCode()
         if (I18n.isRtl(this)) {

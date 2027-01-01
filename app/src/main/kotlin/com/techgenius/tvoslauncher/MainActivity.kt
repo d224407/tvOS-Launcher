@@ -4856,7 +4856,7 @@ class MainActivity : androidx.activity.ComponentActivity() {
 
     // ---------------------------------------------------------------- keys
 
-    fun dispatchKeyEvent(ev: KeyEvent?): Boolean {
+    override fun dispatchKeyEvent(ev: KeyEvent): Boolean {
         if (ambientShowcase) {
             if (ev == null) return true
             val action = ev.getAction()

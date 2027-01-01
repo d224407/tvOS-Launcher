@@ -1911,7 +1911,7 @@ class SetupActivity : androidx.activity.ComponentActivity() {
         page!!.addView(bottom, LinearLayout.LayoutParams(1, 0, 1.4f))
     }
 
-    fun dispatchKeyEvent(ev: android.view.KeyEvent?): Boolean {
+    override fun dispatchKeyEvent(ev: android.view.KeyEvent): Boolean {
         MainActivity.navSound(this, ev!!)
         return super.dispatchKeyEvent(ev)
     }

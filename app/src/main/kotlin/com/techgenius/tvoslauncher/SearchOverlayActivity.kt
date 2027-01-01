@@ -187,7 +187,7 @@ class SearchOverlayActivity : androidx.activity.ComponentActivity() {
         }
     }
 
-    fun dispatchKeyEvent(ev: KeyEvent?): Boolean {
+    override fun dispatchKeyEvent(ev: KeyEvent): Boolean {
         MainActivity.navSound(this, ev!!)
         if (search != null && search!!.dispatch(ev)) return true
         return super.dispatchKeyEvent(ev)
