@@ -7,6 +7,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/).
 ### Added
 
 - GitHub Actions workflow that builds the debug APK.
+- Signed release builds with R8, published as GitHub releases from version tags.
 - Renamed the app to TV Home with application ID `app.tvhome`; updates come from this repository.
 
 ### Changed

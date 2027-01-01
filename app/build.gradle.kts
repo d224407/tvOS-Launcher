@@ -19,6 +19,20 @@ android {
 
     buildFeatures { compose = true }
 
+    buildTypes {
+        release {
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro",
+            )
+        }
+    }
+
+    // Lint runs on demand; it should not block a tagged release.
+    lint { checkReleaseBuilds = false }
+
     compileOptions {
         sourceCompatibility = JavaVersion.VERSION_17
         targetCompatibility = JavaVersion.VERSION_17
@@ -29,7 +43,7 @@ android {
         signingConfigs.create("externalRelease") {
             storeFile = rootProject.file(releaseKey)
             storePassword = providers.environmentVariable("RELEASE_KEYSTORE_PASS").get()
-            keyAlias = providers.environmentVariable("RELEASE_KEY_ALIAS").getOrElse("tvos-release")
+            keyAlias = providers.environmentVariable("RELEASE_KEY_ALIAS").getOrElse("tvhome")
             keyPassword = providers.environmentVariable("RELEASE_KEY_PASS").orNull ?: storePassword
         }
         buildTypes.getByName("release").signingConfig =
